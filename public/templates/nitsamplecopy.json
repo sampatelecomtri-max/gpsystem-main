@@ -1,0 +1,1055 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "field1",
+        "type": "text",
+        "content": "OFFICE OF THE GRAM PANCHAYAT",
+        "position": {
+          "x": 11.12,
+          "y": 5
+        },
+        "width": 188.4,
+        "height": 6.29,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field2",
+        "type": "text",
+        "content": "{{gpnameUpper}}\n",
+        "position": {
+          "x": 10.159999999999997,
+          "y": 10.21
+        },
+        "width": 189.84,
+        "height": 6.03,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 14,
+        "lineHeight": 1.1,
+        "characterSpacing": 0,
+        "fontColor": "#0e8fec",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "field3",
+        "type": "text",
+        "content": "(NOTICE INVITING E - TENDER (TWO COVER SYSTEM)",
+        "position": {
+          "x": 10.56,
+          "y": 22.6
+        },
+        "width": 189.44,
+        "height": 5.76,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "NotoSansJP",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "callcount",
+        "type": "text",
+        "content": "(E-Procurement- 1st Call)",
+        "position": {
+          "x": 10,
+          "y": 29.14
+        },
+        "width": 190,
+        "height": 4.43,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1c00ff",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "field5",
+        "type": "text",
+        "content": "(website https://tenders.wb.gov.in/)",
+        "position": {
+          "x": 10,
+          "y": 34.34
+        },
+        "width": 189.83,
+        "height": 5.49,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0287f5",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "memono1",
+        "type": "text",
+        "content": "Memo No: 165/{{gpcode}}/2024",
+        "position": {
+          "x": 10.56,
+          "y": 41.12
+        },
+        "width": 55.85,
+        "height": 5.76,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "memoDate1",
+        "type": "text",
+        "content": "Date: 25/05/2024",
+        "position": {
+          "x": 164.28,
+          "y": 40.86
+        },
+        "width": 35.72,
+        "height": 5.82,
+        "rotate": 0,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "field8",
+        "type": "text",
+        "content": "For and on behalf of the {{gpname}}, the Executive Assitant, {{gpname}} invites online percentage rate basis tenders for the following works by two cover system. Pre-qualification documents in a separate cover and Bid documents with schedule rate in another cover are to be submitted online by the contractors who satisfy the terms and conditions set out in pre-qualification documents.",
+        "position": {
+          "x": 10,
+          "y": 47.47
+        },
+        "width": 189.72,
+        "height": 16.33,
+        "rotate": 0,
+        "alignment": "justify",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "worklist",
+        "type": "table",
+        "position": {
+          "x": 10.419999999999987,
+          "y": 70.38
+        },
+        "width": 189.58,
+        "height": 14.4672,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "Sl No",
+          "Name of the work",
+          "Fund",
+          "Tender Amount (In Rs.)",
+          "Tender Form Fee (In Rs.)",
+          "Earnest Money (Rs.)",
+          "Credential /payment Certificate Required Minimun 60%",
+          "Work Completion Period"
+        ],
+        "headWidthPercentages": [
+          5.00921341748866,
+          36.13063972828094,
+          6.8547784906108165,
+          11.075047061267018,
+          9.816224790775804,
+          8.787945722113252,
+          13.537556704292852,
+          8.788594085170661
+        ],
+        "tableStyles": {
+          "borderWidth": 0.4,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 8,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#000000",
+          "backgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.3,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 8,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#888888",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field10",
+        "type": "text",
+        "content": "The date for opening of financial bid document of the technically qualified bidders and selection of qualified bidders will be informed later. If any dates are changed due to un-avoidable circumstances intimation will be given in website and/or office notice board. No individual intimation will be issued in this connection.",
+        "position": {
+          "x": 10,
+          "y": 86.13
+        },
+        "width": 189.8,
+        "height": 11.84,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field11",
+        "type": "text",
+        "content": "Eligibility Criterial for Participation in tender & Information to Bidders",
+        "position": {
+          "x": 10.86,
+          "y": 98.67
+        },
+        "width": 189.14,
+        "height": 5.76,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#ffffff",
+        "fontName": "Roboto",
+        "backgroundColor": "#000000",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field30",
+        "type": "text",
+        "content": "Annexure-A",
+        "position": {
+          "x": 10,
+          "y": 64.36
+        },
+        "width": 189.99,
+        "height": 5.49,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#ffffff",
+        "backgroundColor": "#000000",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "field2 copy",
+        "type": "text",
+        "content": "{{gpaddress}}",
+        "position": {
+          "x": 10.159999999999997,
+          "y": 16.72
+        },
+        "width": 189.84,
+        "height": 6.03,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 12,
+        "lineHeight": 1.1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "elegible",
+        "type": "table",
+        "position": {
+          "x": 10.129999999999995,
+          "y": 105.38
+        },
+        "width": 189.87,
+        "height": 7.10464,
+        "content": "[[\"\"]]",
+        "showHead": false,
+        "head": [
+          "Name"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#ffffff",
+          "borderColor": "",
+          "backgroundColor": "#2980ba",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 5,
+            "right": 5,
+            "bottom": 5,
+            "left": 5
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 11,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 0.8,
+          "fontColor": "#000000",
+          "borderColor": "#888888",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#f5f5f5",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field43",
+        "type": "text",
+        "content": "N.B. – If the office remains closed due to any unavoidable circumstances on above-mentioned any days, then next working day will come into force & the scheduled time will remain unchanged. Original certificates or documents as specified in Annexure-B (No. 2&3) must be produced on demand at any stage of tender procedure.",
+        "position": {
+          "x": 10.37,
+          "y": 132.56
+        },
+        "width": 189.63,
+        "height": 12.64,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field44",
+        "type": "text",
+        "content": "Annexure-B",
+        "position": {
+          "x": 10.37,
+          "y": 143.86
+        },
+        "width": 189.63,
+        "height": 4.97,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#fcf9f9",
+        "backgroundColor": "#000000",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field45",
+        "type": "text",
+        "content": "Qualification Criteria:-",
+        "position": {
+          "x": 10.26,
+          "y": 149.73
+        },
+        "width": 45,
+        "height": 5.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field43 copy",
+        "type": "text",
+        "content": "The Tender Inviting & Accepting Authority will determine the eligibility of each bidder, the bidders shall have to meet all the minimum criteria regarding:",
+        "position": {
+          "x": 10.37,
+          "y": 155.63
+        },
+        "width": 189.63,
+        "height": 8.4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field54 copy 3",
+        "type": "text",
+        "content": "The bidder will be automatically disqualified failing to submit any of the above stated documents on the date and the time period of filling of the-folder and at the time of scrutiny of Technical Bid/ Tender documents. If any document submitted by a bidder is either manufactured or fake or  false, in such cases the eligibility of the bidder/tenderer will be out rightly rejected at any stage without any prejudice with forfeiture of earnest money forthwith.",
+        "position": {
+          "x": 10.37,
+          "y": 173.19
+        },
+        "width": 189.63,
+        "height": 15.8,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field58",
+        "type": "text",
+        "content": "Terms and Conditions:",
+        "position": {
+          "x": 10.379999999999995,
+          "y": 188.42
+        },
+        "width": 189.62,
+        "height": 6.02,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#faf7f7",
+        "backgroundColor": "#000000",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": true,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "timetable",
+        "type": "table",
+        "position": {
+          "x": 10,
+          "y": 114.24
+        },
+        "width": 190,
+        "height": 17.4088,
+        "content": "[[\"Alice\",\"New York\"]]",
+        "showHead": true,
+        "head": [
+          "Date & Time Schedule:",
+          ""
+        ],
+        "headWidthPercentages": [
+          50,
+          50
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 11,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#242121",
+          "borderColor": "",
+          "backgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 4
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#000000",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#fafafa",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "qualify",
+        "type": "table",
+        "position": {
+          "x": 10,
+          "y": 164.37
+        },
+        "width": 190,
+        "height": 6.8224,
+        "content": "[[\"Alice\"]]",
+        "showHead": false,
+        "head": [
+          "Name"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#ffffff",
+          "borderColor": "",
+          "backgroundColor": "#2980ba",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 5,
+            "right": 5,
+            "bottom": 5,
+            "left": 5
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 0.8,
+          "fontColor": "#000000",
+          "borderColor": "#888888",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#f5f5f5",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "termcondition",
+        "type": "table",
+        "position": {
+          "x": 10.52,
+          "y": 195.93
+        },
+        "width": 189.42,
+        "height": 7.5280000000000005,
+        "content": "[[\"Alice\"]]",
+        "showHead": false,
+        "head": [
+          "Name"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#ffffff",
+          "borderColor": "",
+          "backgroundColor": "#2980ba",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 5,
+            "right": 5,
+            "bottom": 5,
+            "left": 5
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#888888",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#f5f5f5",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field25",
+        "type": "text",
+        "content": "The Executive Assistant\t\n{{gpnameUpper}}\t",
+        "position": {
+          "x": 140.18,
+          "y": 210.68
+        },
+        "width": 59.8,
+        "height": 10.05,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "memono2",
+        "type": "text",
+        "content": "Memo No: 130/{{gpcode}}/2025",
+        "position": {
+          "x": 10.26,
+          "y": 223.89
+        },
+        "width": 54.26,
+        "height": 7.09,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "memoDate2",
+        "type": "text",
+        "content": "Date: 24/04/2025",
+        "position": {
+          "x": 161.88,
+          "y": 222.63
+        },
+        "width": 38.12,
+        "height": 7.88,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "field28",
+        "type": "text",
+        "content": "Copy forwarded for information and with a request for making an arrangement to display the notice for wide publicity to :-",
+        "position": {
+          "x": 11.18,
+          "y": 233.28
+        },
+        "width": 188.82,
+        "height": 8.67,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0059cc",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "field25 copy",
+        "type": "text",
+        "content": "The Executive Assistant\t\n{{gpnameUpper}}\t",
+        "position": {
+          "x": 135.42,
+          "y": 258.53
+        },
+        "width": 64.58,
+        "height": 10,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "forwat",
+        "type": "table",
+        "position": {
+          "x": 10.92,
+          "y": 243.22
+        },
+        "width": 120.91,
+        "height": 14.3504,
+        "content": "[[\"Alice\"],[\"Bob\"]]",
+        "showHead": false,
+        "head": [
+          "Name"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#ffffff",
+          "borderColor": "",
+          "backgroundColor": "#2980ba",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 5,
+            "right": 5,
+            "bottom": 5,
+            "left": 5
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#888888",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      5,
+      5,
+      7,
+      5
+    ],
+    "staticSchema": [
+      {
+        "name": "field1",
+        "type": "text",
+        "content": "Page {  currentPage} of { totalPages}",
+        "position": {
+          "x": 82.5,
+          "y": 287
+        },
+        "width": 45,
+        "height": 10,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false
+      }
+    ]
+  },
+  "pdfmeVersion": "5.4.0"
+}

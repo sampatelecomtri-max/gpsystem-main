@@ -1,0 +1,303 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "header_line",
+        "type": "line",
+        "position": {
+          "x": 10,
+          "y": 90
+        },
+        "width": 190,
+        "height": 0,
+        "borderWidth": 1,
+        "borderColor": "#1e88e5",
+        "content": ""
+      },
+      {
+        "name": "date_label",
+        "type": "text",
+        "content": "Date:",
+        "position": {
+          "x": 143.62,
+          "y": 98.89
+        },
+        "width": 12.44,
+        "height": 4.76,
+        "fontSize": 11,
+        "alignment": "right",
+        "fontName": "Roboto",
+        "readOnly": true
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "content": "{{date}}",
+        "position": {
+          "x": 160,
+          "y": 99.71
+        },
+        "width": 40,
+        "height": 5,
+        "fontSize": 11,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "to_label",
+        "type": "text",
+        "content": "To,",
+        "position": {
+          "x": 17.35,
+          "y": 107.86
+        },
+        "width": 20,
+        "height": 5,
+        "fontSize": 12,
+        "fontName": "Roboto",
+        "readOnly": true
+      },
+      {
+        "name": "pradhan_label",
+        "type": "text",
+        "content": "The Executive Assistant",
+        "position": {
+          "x": 17.62,
+          "y": 113.07
+        },
+        "width": 50,
+        "height": 5,
+        "fontSize": 12,
+        "fontName": "Roboto",
+        "readOnly": true
+      },
+      {
+        "name": "gp_name",
+        "type": "text",
+        "content": "{{gpname}}",
+        "position": {
+          "x": 18.68,
+          "y": 119.06
+        },
+        "width": 100,
+        "height": 5,
+        "fontSize": 12,
+        "fontName": "Roboto",
+        "fontColor": "#0d47a1"
+      },
+      {
+        "name": "district_label",
+        "type": "text",
+        "content": "{{district}}, {{state}}",
+        "position": {
+          "x": 19.73,
+          "y": 125.33
+        },
+        "width": 120,
+        "height": 5,
+        "fontSize": 11,
+        "fontName": "Roboto",
+        "readOnly": true,
+        "fontColor": "#555555"
+      },
+      {
+        "name": "subject_bg",
+        "type": "rectangle",
+        "position": {
+          "x": 10,
+          "y": 131
+        },
+        "width": 190,
+        "height": 12,
+        "backgroundColor": "#e3f2fd",
+        "borderColor": "#90caf9",
+        "borderWidth": 0.5,
+        "content": ""
+      },
+      {
+        "name": "subject_label",
+        "type": "text",
+        "content": "Subject: Request for Refund of Earnest Money Deposit (EMD)",
+        "position": {
+          "x": 15,
+          "y": 134
+        },
+        "width": 180,
+        "height": 7,
+        "fontSize": 12,
+        "fontName": "Roboto",
+        "alignment": "center",
+        "fontColor": "#0d47a1",
+        "readOnly": true
+      },
+      {
+        "name": "ref_label",
+        "type": "text",
+        "content": "Ref: NIT No: {{nit_details_subject}} | Work Sl No: {{work_sl_no}}",
+        "position": {
+          "x": 17.62,
+          "y": 146
+        },
+        "width": 170,
+        "height": 6,
+        "fontSize": 10,
+        "fontName": "Roboto",
+        "alignment": "center"
+      },
+      {
+        "name": "salutation",
+        "type": "text",
+        "content": "Respected Sir/Madam,",
+        "position": {
+          "x": 18.41,
+          "y": 154
+        },
+        "width": 80,
+        "height": 6,
+        "fontSize": 12,
+        "fontName": "Roboto",
+        "readOnly": true
+      },
+      {
+        "name": "paragraph1",
+        "type": "text",
+        "content": "I am writing to kindly request the refund of the Earnest Money Deposit (EMD) for the work:",
+        "position": {
+          "x": 20.26,
+          "y": 160
+        },
+        "width": 170,
+        "height": 8,
+        "fontSize": 11,
+        "fontName": "Roboto",
+        "readOnly": true,
+        "lineHeight": 1.4
+      },
+      {
+        "name": "work_name",
+        "type": "text",
+        "content": "{{work_name}}",
+        "position": {
+          "x": 21.04,
+          "y": 170
+        },
+        "width": 160,
+        "height": 8,
+        "fontSize": 11,
+        "fontName": "Roboto",
+        "lineHeight": 1.4
+      },
+      {
+        "name": "paragraph2_continued",
+        "type": "text",
+        "content": "{{paragraph2_continued}}",
+        "position": {
+          "x": 19.87,
+          "y": 180
+        },
+        "width": 170,
+        "height": 14,
+        "fontSize": 11,
+        "fontName": "Roboto",
+        "lineHeight": 1.4,
+        "alignment": "justify"
+      },
+      {
+        "name": "emd_amount_label",
+        "type": "text",
+        "content": "EMD Amount:",
+        "position": {
+          "x": 20,
+          "y": 198
+        },
+        "width": 35,
+        "height": 5,
+        "fontSize": 11,
+        "fontName": "Roboto",
+        "readOnly": true
+      },
+      {
+        "name": "emd_amount",
+        "type": "text",
+        "content": "{{emd_amount}}",
+        "position": {
+          "x": 55,
+          "y": 198
+        },
+        "width": 50,
+        "height": 5,
+        "fontSize": 11,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "thank_you",
+        "type": "text",
+        "content": "Thanking you,",
+        "position": {
+          "x": 20,
+          "y": 215
+        },
+        "width": 60,
+        "height": 5,
+        "fontSize": 11,
+        "fontName": "Roboto",
+        "readOnly": true
+      },
+      {
+        "name": "sincerely",
+        "type": "text",
+        "content": "Yours Faithfully,",
+        "position": {
+          "x": 140,
+          "y": 236
+        },
+        "width": 50,
+        "height": 5,
+        "fontSize": 11,
+        "fontName": "Roboto",
+        "alignment": "center",
+        "readOnly": true
+      },
+      {
+        "name": "contractor_name",
+        "type": "text",
+        "content": "{{contractor_name}}",
+        "position": {
+          "x": 138,
+          "y": 245
+        },
+        "width": 55,
+        "height": 5,
+        "fontSize": 10,
+        "fontName": "Roboto",
+        "alignment": "center",
+        "fontColor": "#000000"
+      },
+      {
+        "name": "contractor_address",
+        "type": "text",
+        "content": "{{contractor_address}}",
+        "position": {
+          "x": 138,
+          "y": 252
+        },
+        "width": 55,
+        "height": 10,
+        "fontSize": 10,
+        "fontName": "Roboto",
+        "alignment": "center",
+        "fontColor": "#555555"
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  "pdfmeVersion": "5.5.6"
+}

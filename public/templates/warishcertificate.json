@@ -1,0 +1,611 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "field1",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 20,
+          "y": 12
+        },
+        "width": 170,
+        "height": 7.94,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "bottom",
+        "fontSize": 23,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#3c08a7",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSansJP-Regular"
+      },
+      {
+        "name": "field2",
+        "type": "text",
+        "content": "{{blockname}} Block, {{district}}",
+        "position": {
+          "x": 20,
+          "y": 20.06
+        },
+        "width": 170,
+        "height": 6.29,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#031257",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-bold"
+      },
+      {
+        "name": "field4",
+        "type": "text",
+        "content": "Certificate No:",
+        "position": {
+          "x": 20,
+          "y": 27.8
+        },
+        "width": 32.27,
+        "height": 8.4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "ref",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 52.52,
+          "y": 28.01
+        },
+        "width": 46.59,
+        "height": 7.08,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field6",
+        "type": "text",
+        "content": "Date: ",
+        "position": {
+          "x": 142.2,
+          "y": 27.95
+        },
+        "width": 11.91,
+        "height": 6.35,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "refdate",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 154.53,
+          "y": 27.89
+        },
+        "width": 35.45,
+        "height": 7.14,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "body1",
+        "type": "text",
+        "content": "This is to certify that Chhanoyar Mondal, son of Maniraj Mondal, residing at {{gpnameinshort}} Village, under {{blockname}} Police Station of {{district}} District, {{state}} State, expired on 01-Feb-2018, leaving behind the following persons as his/her legal heirs",
+        "position": {
+          "x": 21.45,
+          "y": 43.44
+        },
+        "width": 168.28,
+        "height": 18.71,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field10",
+        "type": "text",
+        "content": "All the particulars regarding them are provided below: ",
+        "position": {
+          "x": 20.53,
+          "y": 63.29
+        },
+        "width": 152.69,
+        "height": 5.23,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "bottom",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "table",
+        "type": "table",
+        "position": {
+          "x": 20.379999999999995,
+          "y": 70.48
+        },
+        "width": 169.62,
+        "height": 10.3504,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "Sl No",
+          "Name of the legal heirs   ",
+          "Relationship with the deceased",
+          "Marital Status",
+          "Husband Name"
+        ],
+        "headWidthPercentages": [
+          6.951363946319921,
+          28.49377920837113,
+          22.94811148728734,
+          18.987272644815633,
+          22.619472713205973
+        ],
+        "tableStyles": {
+          "borderWidth": 0.1,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontName": "NotoSerifJP-Regular",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#000000",
+          "backgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "NotoSerifJP-Regular",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#000000",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 2,
+            "left": 3
+          }
+        },
+        "columnStyles": {
+          "alignment": {
+            "0": "center",
+            "1": "left",
+            "2": "center",
+            "4": "left"
+          }
+        },
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field12",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 20.26,
+          "y": 81.77
+        },
+        "width": 169.08,
+        "height": 9.46,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field13",
+        "type": "text",
+        "content": "This legal heir certificate is issued based on the recommendation of the concerned Gram Sansad Member.",
+        "position": {
+          "x": 20.909999999999997,
+          "y": 99.46
+        },
+        "width": 169.09,
+        "height": 7.33,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1a64d3",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular",
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "field14",
+        "type": "text",
+        "content": "{{gpnameUpper}}\t\n{{blockname}} Block, {{district}}\t",
+        "position": {
+          "x": 120.94,
+          "y": 118.47
+        },
+        "width": 69.06,
+        "height": 15.02,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "bottom",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field15",
+        "type": "line",
+        "position": {
+          "x": 20,
+          "y": 27.23
+        },
+        "width": 170,
+        "height": 0.4,
+        "rotate": 0,
+        "opacity": 1,
+        "readOnly": true,
+        "color": "#00421b",
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "field16",
+        "type": "text",
+        "content": "Note:",
+        "position": {
+          "x": 20,
+          "y": 92.08
+        },
+        "width": 14.3,
+        "height": 7.62,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "bottom",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field17",
+        "type": "text",
+        "content": "Legal Heir Certificate",
+        "position": {
+          "x": 89.85,
+          "y": 36.43
+        },
+        "width": 46.43,
+        "height": 8.4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#00970a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSansJP-Regular",
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "horizontal"
+        }
+      },
+      {
+        "name": "field19",
+        "type": "text",
+        "content": "Authorised Signatory",
+        "position": {
+          "x": 120.41,
+          "y": 108.18
+        },
+        "width": 68.54,
+        "height": 8.14,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field18",
+        "type": "text",
+        "content": "Office of The Pradhan",
+        "position": {
+          "x": 20,
+          "y": 6.38
+        },
+        "width": 170,
+        "height": 5.23,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field20",
+        "type": "qrcode",
+        "content": "https://pdfme.com/",
+        "position": {
+          "x": 29.84,
+          "y": 108.13
+        },
+        "backgroundColor": "#ffffff",
+        "barColor": "#000000",
+        "width": 18.79,
+        "height": 17.99,
+        "rotate": 0,
+        "opacity": 1,
+        "required": false
+      },
+      {
+        "name": "field21",
+        "type": "text",
+        "content": "{{domainUrl}}",
+        "position": {
+          "x": 20,
+          "y": 128.29
+        },
+        "width": 40.75,
+        "height": 4.16,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 8,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field22",
+        "type": "text",
+        "content": "Certificate Valid for 6 Months",
+        "position": {
+          "x": 21.32,
+          "y": 132.74
+        },
+        "width": 41.27,
+        "height": 4.23,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 8,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "logo",
+        "type": "image",
+        "content": "",
+        "position": {
+          "x": 21.3,
+          "y": 5
+        },
+        "width": 25.4,
+        "height": 21.43,
+        "rotate": 0,
+        "opacity": 1,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "digitally_signed",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 120,
+          "y": 100
+        },
+        "width": 70,
+        "height": 10,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#ff0000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      5,
+      20,
+      5,
+      20
+    ]
+  },
+  "pdfmeVersion": "5.4.0"
+}

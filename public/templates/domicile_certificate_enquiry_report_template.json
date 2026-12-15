@@ -1,0 +1,516 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "memono",
+        "type": "text",
+        "content": "Memo No: 141/{{gpcode}}/2025",
+        "position": {
+          "x": 15.26,
+          "y": 35.24
+        },
+        "width": 80,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#1e40af",
+        "fontName": "Roboto",
+        "backgroundColor": "#eff6ff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "memodate",
+        "type": "text",
+        "content": "Date: 10-10-2025",
+        "position": {
+          "x": 131.06,
+          "y": 35.24
+        },
+        "width": 65,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#1e40af",
+        "fontName": "Roboto",
+        "backgroundColor": "#eff6ff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field3",
+        "type": "text",
+        "content": "To\nThe Block Development Office\n{{blockname}} Block\n{{blockname}} {{district}}",
+        "position": {
+          "x": 14.74,
+          "y": 45.39
+        },
+        "width": 180,
+        "height": 20,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1.3,
+        "characterSpacing": 0,
+        "fontColor": "#374151",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field4",
+        "type": "text",
+        "content": "Subject: Domicile Certificate Enquiry Report Submission",
+        "position": {
+          "x": 15.52,
+          "y": 68.21
+        },
+        "width": 179.92,
+        "height": 7.41,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field5",
+        "type": "text",
+        "content": "Sir/Madam,\n\nAs directed in your letter No. [Letter Number] dated [DD/MM/YYYY], I have conducted an enquiry regarding the domicile status of [Applicant's Name], S/o/D/o [Father's/Mother's Name], resident of [Full Address].\n\nDuring the enquiry, the applicant's residential status and identity were verified through local investigation and examination of official records.",
+        "position": {
+          "x": 15.26,
+          "y": 78.18
+        },
+        "width": 179.92,
+        "height": 36.51,
+        "rotate": 0,
+        "alignment": "justify",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1.4,
+        "characterSpacing": 0,
+        "fontColor": "#374151",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false
+      },
+      {
+        "name": "field6",
+        "type": "text",
+        "content": "Enquiry Findings",
+        "position": {
+          "x": 14.74,
+          "y": 116.24
+        },
+        "width": 180,
+        "height": 8,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#ffffff",
+        "fontName": "Roboto",
+        "backgroundColor": "#04cf90",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "enquiryTable",
+        "type": "table",
+        "position": {
+          "x": 14.21,
+          "y": 125.18
+        },
+        "width": 180,
+        "height": 49.284800000000004,
+        "content": "[[\"1\",\"Applicant Name\",\"[Applicant's Full Name]\"],[\"2\",\"Father's/Mother's Name\",\"[Name]\"],[\"3\",\"Permanent Address\",\"[Full Address]\"],[\"4\",\"Length of Residence\",\"[Years/Months]\"],[\"5\",\"Verification Source\",\"[Local Records / GP Certificate / Electoral Roll]\"]]",
+        "showHead": true,
+        "head": [
+          "Sl. No.",
+          "Particulars",
+          "Details"
+        ],
+        "headWidthPercentages": [
+          15,
+          35,
+          50
+        ],
+        "tableStyles": {
+          "borderWidth": 0.5,
+          "borderColor": "#ffffff"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#000000",
+          "borderColor": "#ffffff",
+          "backgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#374151",
+          "borderColor": "#ffffff",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.3,
+            "right": 0.3,
+            "bottom": 0.3,
+            "left": 0.3
+          },
+          "padding": {
+            "top": 2,
+            "right": 3,
+            "bottom": 2,
+            "left": 3
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field8",
+        "type": "text",
+        "content": "Documents Verified",
+        "position": {
+          "x": 13.74,
+          "y": 178.18
+        },
+        "width": 180,
+        "height": 8,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#ffffff",
+        "fontName": "Roboto",
+        "backgroundColor": "#7c3aed",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false
+      },
+      {
+        "name": "documentsTable",
+        "type": "table",
+        "position": {
+          "x": 13.94,
+          "y": 186.18
+        },
+        "width": 180,
+        "height": 54.55488,
+        "content": "[[\"1\",\"Ration Card\",\"__________\",\"__________ Authority\"],[\"2\",\"Voter ID Card\",\"__________\",\"__________ Authority\"],[\"3\",\"Aadhaar Card\",\"__________\",\"UIDAI\"],[\"4\",\"Birth/School Certificate\",\"__________\",\"__________ Authority\"],[\"5\",\"Land/Property Records\",\"__________\",\"__________ Authority\"],[\"6\",\"Other Document(s)\",\"__________\",\"__________ Authority\"]]",
+        "showHead": true,
+        "head": [
+          "Sl. No.",
+          "Document Name",
+          "Document Number",
+          "Issued Authority"
+        ],
+        "headWidthPercentages": [
+          12,
+          35,
+          25,
+          28
+        ],
+        "tableStyles": {
+          "borderWidth": 0.5,
+          "borderColor": "#ffffff"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#000000",
+          "borderColor": "#ffffff",
+          "backgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 8,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#374151",
+          "borderColor": "#ffffff",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.3,
+            "right": 0.3,
+            "bottom": 0.3,
+            "left": 0.3
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field10",
+        "type": "text",
+        "content": "Final Report",
+        "position": {
+          "x": 13.68,
+          "y": 241.47
+        },
+        "width": 179.92,
+        "height": 4.76,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field11",
+        "type": "text",
+        "content": "Based on the above enquiry and document verification, it is confirmed that the applicant [is / is not] a permanent resident of the above-mentioned address.",
+        "position": {
+          "x": 13.67,
+          "y": 247.42
+        },
+        "width": 179.92,
+        "height": 9,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.3,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field12",
+        "type": "text",
+        "content": "Signature & Seal",
+        "position": {
+          "x": 130.27,
+          "y": 276.71
+        },
+        "width": 65,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#1e40af",
+        "fontName": "Roboto",
+        "backgroundColor": "#eff6ff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "staticSchema": [
+      {
+        "name": "field1",
+        "type": "text",
+        "content": "Office of The Prodhan",
+        "position": {
+          "x": 0,
+          "y": 5
+        },
+        "width": 210,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 13,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#1e40af",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field2",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 0,
+          "y": 15
+        },
+        "width": 210,
+        "height": 8,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 16,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "vertical"
+        },
+        "fontColor": "#1e40af",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field3",
+        "type": "text",
+        "content": "{{gpaddress}}",
+        "position": {
+          "x": 0,
+          "y": 26
+        },
+        "width": 210,
+        "height": 6,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Roboto",
+        "backgroundColor": "#ffffff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field4",
+        "type": "line",
+        "position": {
+          "x": 0,
+          "y": 33
+        },
+        "width": 210,
+        "height": 0.5,
+        "rotate": 0,
+        "opacity": 1,
+        "readOnly": true,
+        "color": "#1e40af",
+        "required": false,
+        "content": ""
+      }
+    ]
+  },
+  "pdfmeVersion": "5.4.1"
+}

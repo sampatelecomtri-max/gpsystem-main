@@ -1,0 +1,904 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "gpname",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 32.47,
+          "y": 8.89
+        },
+        "width": 159.54,
+        "height": 7.94,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#0f766e",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSansJP-Regular",
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "gpaddress",
+        "type": "text",
+        "content": "{{gpaddress}}",
+        "position": {
+          "x": 10,
+          "y": 18.73
+        },
+        "width": 190,
+        "height": 4.7,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular",
+        "dynamicFontSize": {
+          "min": 6,
+          "max": 12,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "field3",
+        "type": "text",
+        "content": "Memo. No.:-",
+        "position": {
+          "x": 10,
+          "y": 25.76
+        },
+        "width": 26.72,
+        "height": 7.41,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "refno",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 38.32,
+          "y": 25.01
+        },
+        "width": 45,
+        "height": 6.55,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "refdate",
+        "type": "text",
+        "content": "22-10-2024",
+        "position": {
+          "x": 170.74,
+          "y": 25.13
+        },
+        "width": 28.33,
+        "height": 6.02,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field6",
+        "type": "text",
+        "content": " Date:-",
+        "position": {
+          "x": 153.97,
+          "y": 24.94
+        },
+        "width": 15.63,
+        "height": 6.02,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field7",
+        "type": "line",
+        "position": {
+          "x": 10,
+          "y": 23.93
+        },
+        "width": 190,
+        "height": 0.8,
+        "rotate": 0,
+        "opacity": 0.9,
+        "readOnly": true,
+        "color": "#475569",
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "field8",
+        "type": "text",
+        "content": "Letter of Acceptance Cum Work Order for execution of compact work",
+        "position": {
+          "x": 10,
+          "y": 33.73
+        },
+        "width": 190,
+        "height": 8.14,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0ea5a7",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSansJP-Regular",
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "field9",
+        "type": "text",
+        "content": " To",
+        "position": {
+          "x": 10,
+          "y": 41.75
+        },
+        "width": 9.81,
+        "height": 6.28,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "bottom",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "agencyname",
+        "type": "text",
+        "content": "SUJOY MONDAL",
+        "position": {
+          "x": 10.3,
+          "y": 48.03
+        },
+        "width": 62.99,
+        "height": 8.41,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "agencyadd",
+        "type": "text",
+        "content": "{{gpnameinshort}},{{gpaddress}}",
+        "position": {
+          "x": 10,
+          "y": 58.62
+        },
+        "width": 62.97,
+        "height": 14.55,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 0.9,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field12",
+        "type": "text",
+        "content": "Fund:",
+        "position": {
+          "x": 124.11,
+          "y": 47.27
+        },
+        "width": 13.23,
+        "height": 9,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field13",
+        "type": "text",
+        "content": "Work Sl. No.-",
+        "position": {
+          "x": 125.45,
+          "y": 57.94
+        },
+        "width": 28.06,
+        "height": 9.99,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "fund",
+        "type": "text",
+        "content": "15th CFC",
+        "position": {
+          "x": 138.34,
+          "y": 47.95
+        },
+        "width": 61.65,
+        "height": 8.47,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "worksl",
+        "type": "text",
+        "content": "10",
+        "position": {
+          "x": 153.41,
+          "y": 57.89
+        },
+        "width": 46.59,
+        "height": 9.99,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0d9488",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field16",
+        "type": "text",
+        "content": " Ref: NIT Vide Memo. No.",
+        "position": {
+          "x": 10.3,
+          "y": 75.93
+        },
+        "width": 61.91,
+        "height": 6.35,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "#f8f8f8",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "nitno",
+        "type": "text",
+        "content": "140/{{gpcode}}/2024  Date:- 02-09-2024",
+        "position": {
+          "x": 73.44,
+          "y": 75.93
+        },
+        "width": 126.3,
+        "height": 6.02,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#ffffff",
+        "backgroundColor": "#0ea5a7",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field20",
+        "type": "text",
+        "content": "Sub: Work Order for execution of work against the scheme  namely ",
+        "position": {
+          "x": 10,
+          "y": 83.99
+        },
+        "width": 190,
+        "height": 7.61,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "workname",
+        "type": "text",
+        "content": "Const of Paka drain with slab and soak pit from House of Suchandan Sarkar to Minal Mondal Land at Dabra-89098331",
+        "position": {
+          "x": 10,
+          "y": 91.73
+        },
+        "width": 190,
+        "height": 12.9,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0ea5a7",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSansJP-Regular",
+        "dynamicFontSize": {
+          "min": 10,
+          "max": 13,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "body1",
+        "type": "text",
+        "content": "As the  rate offered by you for execution of the above mentioned scheme under 15th FC TIED fund, invited vide above NIT is found to be the 1st. lowest, also in view of the agreement executed by you on 22-10-24 for accomplishing the proposed consolidated work, following are the stipulated terms and conditions and the work order is hereby issued for execution of  work at the accepted rate which is 0.06% less to the NIT Tendered Amount.",
+        "position": {
+          "x": 10.02,
+          "y": 105.69
+        },
+        "width": 189.98,
+        "height": 24.01,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular",
+        "dynamicFontSize": {
+          "min": 10,
+          "max": 13,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "body2",
+        "type": "text",
+        "content": "Entire work will have to be completed under the effective and technical guidance of Nirman Sahayak of Gram Panchayat. The said work shall have to be completed within 30(Thirty) days from the date of receiving the work order.",
+        "position": {
+          "x": 10.02,
+          "y": 152.34
+        },
+        "width": 189.98,
+        "height": 17.66,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular",
+        "dynamicFontSize": {
+          "min": 9,
+          "max": 12,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "field25",
+        "type": "text",
+        "content": "If the executed works are found to be of inferior quality, then the contractor will have to remove the same from the work site at his own cost. Other terms and conditions as mentioned in the agreement will have to follow seriously to release the payment.",
+        "position": {
+          "x": 10.009999999999991,
+          "y": 172.01
+        },
+        "width": 189.99,
+        "height": 16.09,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular",
+        "dynamicFontSize": {
+          "min": 10,
+          "max": 13,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "field26",
+        "type": "text",
+        "content": "EA",
+        "position": {
+          "x": 142.3,
+          "y": 196.49
+        },
+        "width": 57.7,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "footer_line",
+        "type": "line",
+        "position": {
+          "x": 10,
+          "y": 205.5
+        },
+        "width": 190,
+        "height": 0.3,
+        "rotate": 0,
+        "opacity": 0.8,
+        "readOnly": true,
+        "color": "#94a3b8",
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "field27",
+        "type": "text",
+        "content": "Copy forwarded for information to :-",
+        "position": {
+          "x": 10,
+          "y": 206.73
+        },
+        "width": 81.79,
+        "height": 5.76,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "field29",
+        "type": "text",
+        "content": "EA",
+        "position": {
+          "x": 145.76,
+          "y": 228.07
+        },
+        "width": 54.24,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "gpname2",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 134.91,
+          "y": 200.51
+        },
+        "width": 65.09,
+        "height": 5.03,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "table",
+        "type": "table",
+        "position": {
+          "x": 10,
+          "y": 131.11
+        },
+        "width": 190,
+        "height": 19.2896,
+        "content": "[[\"\",\"\",\"\",\"\",\"\"]]",
+        "showHead": true,
+        "head": [
+          "Sl No.",
+          "Name of the consolidated work",
+          "Tender Amount (Rs.)",
+          "Rate accepted (Rs.)",
+          "Deduction at source"
+        ],
+        "headWidthPercentages": [
+          7.244221628376647,
+          44.952607961497975,
+          15.194172161907845,
+          14.50633486939736,
+          18.102663378820175
+        ],
+        "tableStyles": {
+          "borderWidth": 0.6,
+          "borderColor": "#334155"
+        },
+        "headStyles": {
+          "fontName": "NotoSerifJP-Regular",
+          "fontSize": 11,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#0f172a",
+          "borderColor": "#334155",
+          "backgroundColor": "#e6fffb",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "NotoSerifJP-Regular",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#94a3b8",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "columnStyles": {
+          "alignment": {
+            "1": "left"
+          }
+        },
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "forwardtable",
+        "type": "table",
+        "position": {
+          "x": 10.57,
+          "y": 214.09
+        },
+        "width": 111.39,
+        "height": 10.3504,
+        "content": "[[\"1.The Executive Assistant, {{gpshortname}} GP\"],[\"2.The Nirman Sahayak, {{gpshortname}} GP\"]]",
+        "showHead": false,
+        "head": [
+          "Name"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#ffffff",
+          "borderColor": "",
+          "backgroundColor": "#0ea5a7",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 5,
+            "right": 5,
+            "bottom": 5,
+            "left": 5
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#334155",
+          "borderColor": "#94a3b8",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 1,
+            "right": 1,
+            "bottom": 1,
+            "left": 1
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "gpname3",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 143.36,
+          "y": 232.8
+        },
+        "width": 56.64,
+        "height": 5.23,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "NotoSerifJP-Regular"
+      },
+      {
+        "name": "logo",
+        "type": "image",
+        "content": "",
+        "position": {
+          "x": 5,
+          "y": 5
+        },
+        "width": 26.46,
+        "height": 17.46,
+        "rotate": 0,
+        "opacity": 1,
+        "required": false,
+        "readOnly": false
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  "pdfmeVersion": "5.4.1"
+}

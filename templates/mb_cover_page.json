@@ -1,0 +1,189 @@
+{
+    "schemas": [
+        [
+            {
+                "name": "pageNo",
+                "type": "text",
+                "position": {
+                    "x": 160,
+                    "y": 10
+                },
+                "width": 40,
+                "height": 6,
+                "fontSize": 9,
+                "alignment": "right",
+                "content": "",
+                "readOnly": false,
+                "required": false,
+                "fontName": "Roboto"
+            },
+            {
+                "name": "header_title",
+                "type": "text",
+                "content": "No. 3 Kushmandi Gram Panchayat",
+                "position": {
+                    "x": 0,
+                    "y": 27.99
+                },
+                "width": 190,
+                "height": 7.88,
+                "rotate": 0,
+                "alignment": "center",
+                "verticalAlignment": "middle",
+                "fontSize": 16,
+                "lineHeight": 1,
+                "characterSpacing": 1,
+                "fontColor": "#004aff",
+                "backgroundColor": "",
+                "opacity": 1,
+                "strikethrough": false,
+                "underline": false,
+                "required": false,
+                "readOnly": false,
+                "fontName": "Roboto",
+                "dynamicFontSize": {
+                    "min": 4,
+                    "max": 72,
+                    "fit": "vertical"
+                }
+            },
+            {
+                "name": "header_address",
+                "type": "text",
+                "content": "Vill.Kismatdapat , P.O.-Trimohini, Hili Development Block, Dakshin Dinajpur",
+                "position": {
+                    "x": 0,
+                    "y": 37.25
+                },
+                "width": 190,
+                "height": 4.7,
+                "rotate": 0,
+                "alignment": "center",
+                "verticalAlignment": "top",
+                "fontSize": 12,
+                "lineHeight": 1,
+                "characterSpacing": 0,
+                "fontColor": "#000000",
+                "backgroundColor": "",
+                "opacity": 1,
+                "strikethrough": false,
+                "underline": false,
+                "required": false,
+                "readOnly": false,
+                "fontName": "Roboto"
+            },
+            {
+                "name": "title",
+                "type": "text",
+                "content": "MEASUREMENT BOOK",
+                "position": {
+                    "x": 20,
+                    "y": 90
+                },
+                "width": 170,
+                "height": 20,
+                "rotate": 0,
+                "alignment": "center",
+                "verticalAlignment": "middle",
+                "fontSize": 24,
+                "lineHeight": 1,
+                "characterSpacing": 0,
+                "fontColor": "#004aff",
+                "fontName": "Roboto",
+                "backgroundColor": "",
+                "opacity": 1,
+                "strikethrough": false,
+                "underline": false,
+                "required": false,
+                "readOnly": true
+            },
+            {
+                "name": "registerNo",
+                "type": "text",
+                "content": "MB Register No : 03 / 2025–26",
+                "position": {
+                    "x": 20,
+                    "y": 130
+                },
+                "width": 170,
+                "height": 10,
+                "rotate": 0,
+                "alignment": "center",
+                "verticalAlignment": "middle",
+                "fontSize": 14,
+                "lineHeight": 1,
+                "characterSpacing": 0,
+                "fontColor": "#000000",
+                "fontName": "Roboto",
+                "backgroundColor": "",
+                "opacity": 1,
+                "strikethrough": false,
+                "underline": false,
+                "required": false,
+                "readOnly": true
+            },
+            {
+                "name": "office",
+                "type": "text",
+                "content": "Office : Kushmandi Gram Panchayat",
+                "position": {
+                    "x": 20,
+                    "y": 150
+                },
+                "width": 170,
+                "height": 10,
+                "rotate": 0,
+                "alignment": "center",
+                "verticalAlignment": "middle",
+                "fontSize": 13,
+                "lineHeight": 1,
+                "characterSpacing": 0,
+                "fontColor": "#000000",
+                "fontName": "Roboto",
+                "backgroundColor": "",
+                "opacity": 1,
+                "strikethrough": false,
+                "underline": false,
+                "required": false,
+                "readOnly": true
+            },
+            {
+                "name": "year",
+                "type": "text",
+                "content": "Financial Year : 2025–2026",
+                "position": {
+                    "x": 20,
+                    "y": 170
+                },
+                "width": 170,
+                "height": 10,
+                "rotate": 0,
+                "alignment": "center",
+                "verticalAlignment": "middle",
+                "fontSize": 13,
+                "lineHeight": 1,
+                "characterSpacing": 0,
+                "fontColor": "#000000",
+                "fontName": "Roboto",
+                "backgroundColor": "",
+                "opacity": 1,
+                "strikethrough": false,
+                "underline": false,
+                "required": false,
+                "readOnly": true
+            }
+        ]
+    ],
+    "basePdf": {
+        "width": 210,
+        "height": 297,
+        "padding": [
+            20,
+            20,
+            20,
+            20
+        ],
+        "staticSchema": []
+    },
+    "pdfmeVersion": "5.5.6"
+}

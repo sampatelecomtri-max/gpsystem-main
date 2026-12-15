@@ -1,0 +1,630 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "field1",
+        "type": "text",
+        "content": "Office of the Prodhan",
+        "position": {
+          "x": 0.12,
+          "y": 3.06
+        },
+        "width": 209.81,
+        "height": 6.61,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field2",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 0.12,
+          "y": 10.39
+        },
+        "width": 209.81,
+        "height": 6.09,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 28,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1e40af",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field3",
+        "type": "text",
+        "content": "{{gpaddress}}",
+        "position": {
+          "x": 0,
+          "y": 18.3
+        },
+        "width": 210,
+        "height": 4.76,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#374151",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field4",
+        "type": "line",
+        "position": {
+          "x": 0.4,
+          "y": 24.16
+        },
+        "width": 209.55,
+        "height": 0.8,
+        "rotate": 0,
+        "opacity": 1,
+        "readOnly": true,
+        "color": "#1e40af",
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "field5",
+        "type": "image",
+        "content": "",
+        "position": {
+          "x": 0.4,
+          "y": 1.27
+        },
+        "width": 30.43,
+        "height": 22.75,
+        "rotate": 0,
+        "opacity": 1,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field6",
+        "type": "text",
+        "content": "Memo No: 321/{{gpcode}}/2025",
+        "position": {
+          "x": 10.17,
+          "y": 25.42
+        },
+        "width": 57.94,
+        "height": 9.26,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false
+      },
+      {
+        "name": "field7",
+        "type": "text",
+        "content": "Dated: 23-07-2025",
+        "position": {
+          "x": 155,
+          "y": 25.42
+        },
+        "width": 45,
+        "height": 10,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false
+      },
+      {
+        "name": "field8",
+        "type": "text",
+        "content": "NOTICE INVITING QUOTATION FOR SUPPLY",
+        "position": {
+          "x": 10.56,
+          "y": 38.84
+        },
+        "width": 189.44,
+        "height": 6.61,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 16,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "vertical"
+        },
+        "fontColor": "#dc2626",
+        "fontName": "Inter",
+        "backgroundColor": "#fef2f2",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field9",
+        "type": "text",
+        "content": "{{gpnameUpper}} invites sealed quotations from eligible suppliers for the supply of materials as detailed below:",
+        "position": {
+          "x": 11.13,
+          "y": 51.13
+        },
+        "width": 188.87,
+        "height": 10.05,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 13,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#374151",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field10",
+        "type": "line",
+        "position": {
+          "x": 10,
+          "y": 47.47
+        },
+        "width": 190,
+        "height": 0.5,
+        "rotate": 0,
+        "opacity": 1,
+        "readOnly": true,
+        "color": "#d1d5db",
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "field11",
+        "type": "table",
+        "position": {
+          "x": 10.37,
+          "y": 66.45
+        },
+        "width": 189.71,
+        "height": 9.8808,
+        "content": "[[\"\",\"\"]]",
+        "showHead": false,
+        "head": [
+          "Name",
+          "City"
+        ],
+        "headWidthPercentages": [
+          50,
+          50
+        ],
+        "tableStyles": {
+          "borderWidth": 0.5,
+          "borderColor": "#1e40af"
+        },
+        "headStyles": {
+          "fontName": "Inter",
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#ffffff",
+          "borderColor": "",
+          "backgroundColor": "#1e40af",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 8,
+            "right": 8,
+            "bottom": 8,
+            "left": 8
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Inter",
+          "fontSize": 11,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#1f2937",
+          "borderColor": "#e5e7eb",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#f8fafc",
+          "borderWidth": {
+            "top": 0.2,
+            "right": 0.2,
+            "bottom": 0.2,
+            "left": 0.2
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field12",
+        "type": "table",
+        "position": {
+          "x": 8.94,
+          "y": 77.45
+        },
+        "width": 189.97,
+        "height": 22.114400000000003,
+        "content": "[[\"\"]]",
+        "showHead": true,
+        "head": [
+          "Terms and Conditions:"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#ffffff"
+        },
+        "headStyles": {
+          "fontName": "Inter",
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "bottom",
+          "lineHeight": 1,
+          "fontColor": "#1f2937",
+          "borderColor": "#ffffff",
+          "backgroundColor": "#f3f4f6",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Inter",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#374151",
+          "borderColor": "#e5e7eb",
+          "backgroundColor": "#fef3c2",
+          "alternateBackgroundColor": "#fef3c2",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 4,
+            "right": 4,
+            "bottom": 4,
+            "left": 4
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field15",
+        "type": "text",
+        "content": "Prodhan",
+        "position": {
+          "x": 144.31,
+          "y": 113.88
+        },
+        "width": 44.98,
+        "height": 3.7,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field16",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 137.53,
+          "y": 118.24
+        },
+        "width": 67.47,
+        "height": 5.82,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field17",
+        "type": "text",
+        "content": "1. The B.D.O., {{blockname}} Block\n2. The Librarian, Local rural library\n3. Sahaj Tathya Mitra Kendra, Local\n4. Opposition Leader, {{gpshortname}} GP\n5. Office Notice Board\n6.Office Copy",
+        "position": {
+          "x": 5.04,
+          "y": 131.8
+        },
+        "width": 92.6,
+        "height": 27.78,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.3,
+        "characterSpacing": 0,
+        "fontColor": "#374151",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field15 copy",
+        "type": "text",
+        "content": "Prodhan",
+        "position": {
+          "x": 144.64,
+          "y": 173.86
+        },
+        "width": 44.98,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field16 copy",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 137,
+          "y": 179.69
+        },
+        "width": 68,
+        "height": 4.23,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field19",
+        "type": "text",
+        "content": "Copy forwarded for information and with a request for making an arrangement to display the notice for wide publicity to :-",
+        "position": {
+          "x": 5,
+          "y": 121.78
+        },
+        "width": 102.39,
+        "height": 9.26,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#000000",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "staticSchema": [
+      {
+        "name": "field1",
+        "type": "text",
+        "content": "Office of the Prodhan",
+        "position": {
+          "x": 0.12,
+          "y": 3.06
+        },
+        "width": 209.81,
+        "height": 6.61,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1f2937",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field2",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 0.12,
+          "y": 10.39
+        },
+        "width": 209.81,
+        "height": 6.09,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 28,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#1e40af",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field3",
+        "type": "text",
+        "content": "{{gpaddress}}",
+        "position": {
+          "x": 0,
+          "y": 18.3
+        },
+        "width": 210,
+        "height": 4.76,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#374151",
+        "fontName": "Inter",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false
+      },
+      {
+        "name": "field4",
+        "type": "line",
+        "position": {
+          "x": 0.4,
+          "y": 24.16
+        },
+        "width": 209.55,
+        "height": 0.8,
+        "rotate": 0,
+        "opacity": 1,
+        "readOnly": true,
+        "color": "#1e40af",
+        "required": false,
+        "content": ""
+      }
+    ]
+  },
+  "pdfmeVersion": "5.4.1"
+}

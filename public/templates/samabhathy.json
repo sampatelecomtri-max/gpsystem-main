@@ -1,0 +1,386 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "static_field1",
+        "type": "text",
+        "content": "OFFICE OF THE {{gpnameUpper}}",
+        "position": {
+          "x": 0,
+          "y": 12
+        },
+        "width": 297,
+        "height": 8,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 16,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#003366",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "static_field2",
+        "type": "text",
+        "content": "{{gpaddress}}",
+        "position": {
+          "x": 0,
+          "y": 21
+        },
+        "width": 297,
+        "height": 5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#4a5568",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "header_separator_thick",
+        "type": "line",
+        "position": {
+          "x": 5.46,
+          "y": 27
+        },
+        "width": 286.54,
+        "height": 0.79,
+        "rotate": 0,
+        "opacity": 1,
+        "readOnly": true,
+        "color": "#003366",
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "document_sub_header",
+        "type": "text",
+        "content": "PANCHAYATS & RURAL DEVELOPMENT DEPARTMENT",
+        "position": {
+          "x": 5.72,
+          "y": 5.36
+        },
+        "width": 284.96,
+        "height": 5.03,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1,
+        "characterSpacing": 1.5,
+        "fontColor": "#4a5568",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field2",
+        "type": "text",
+        "content": "MUSTER ROLL FOR SAMABYATHI SCHEME",
+        "position": {
+          "x": 94.5,
+          "y": 30
+        },
+        "width": 118.27,
+        "height": 10.05,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1,
+        "characterSpacing": 0.5,
+        "fontColor": "#003366",
+        "fontName": "Roboto",
+        "backgroundColor": "#eef6ff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "mrno",
+        "type": "text",
+        "content": "MR No:",
+        "position": {
+          "x": 5.53,
+          "y": 28.2
+        },
+        "width": 50,
+        "height": 6,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "dateField",
+        "type": "text",
+        "content": "Date:",
+        "position": {
+          "x": 241.23,
+          "y": 28.21
+        },
+        "width": 50,
+        "height": 6,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "data",
+        "type": "table",
+        "position": {
+          "x": 5,
+          "y": 41.81
+        },
+        "width": 287,
+        "height": 10.2336,
+        "content": "[]",
+        "showHead": true,
+        "repeatHead": true,
+        "head": [
+          "Sl. No",
+          "Applicant Name",
+          "Deceased Name",
+          "Deceased Aadhaar No",
+          "Relation",
+          "Address",
+          "Date of Death",
+          "Amount",
+          "Signature / Thumb"
+        ],
+        "headWidthPercentages": [
+          3.94070729335914,
+          17.262829173436558,
+          14.351768233397841,
+          14.074687714764732,
+          8.53477802269505,
+          9.470353646679577,
+          9.193273128046442,
+          7.296463533204317,
+          15.875139254416343
+        ],
+        "tableStyles": {
+          "borderWidth": 0.3,
+          "borderColor": "#cbd5e0"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#ffffff",
+          "borderColor": "#003366",
+          "backgroundColor": "#003366",
+          "borderWidth": {
+            "top": 0.3,
+            "right": 0.3,
+            "bottom": 0.3,
+            "left": 0.3
+          },
+          "padding": {
+            "top": 3,
+            "right": 2,
+            "bottom": 3,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#1a202c",
+          "borderColor": "#cbd5e0",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#f8fafc",
+          "borderWidth": {
+            "top": 0.2,
+            "right": 0.2,
+            "bottom": 0.2,
+            "left": 0.2
+          },
+          "padding": {
+            "top": 4,
+            "right": 2,
+            "bottom": 4,
+            "left": 2
+          }
+        },
+        "columnStyles": {
+          "alignment": {
+            "0": "center",
+            "4": "center",
+            "5": "right"
+          }
+        },
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "declaration_text",
+        "type": "text",
+        "content": "Certified that the above mentioned applicants have received the amount under Samabyathi Scheme as per government norms.",
+        "position": {
+          "x": 5,
+          "y": 57.14
+        },
+        "width": 277,
+        "height": 8,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#4a5568",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field4",
+        "type": "table",
+        "position": {
+          "x": 5,
+          "y": 61.95
+        },
+        "width": 287,
+        "height": 15.5256,
+        "content": "[[\"\\n\\nSignature of Secretary\",\"\\n\\nSignature of Executive Assistant\",\"\\n\\nSignature of Pradhan\"]]",
+        "showHead": false,
+        "repeatHead": false,
+        "head": [
+          "1",
+          "2",
+          "3"
+        ],
+        "headWidthPercentages": [
+          33.33,
+          33.33,
+          33.34
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#ffffff"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#003366",
+          "borderColor": "",
+          "backgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 5,
+            "right": 5,
+            "bottom": 5,
+            "left": 5
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "bottom",
+          "lineHeight": 1,
+          "fontColor": "#2d3748",
+          "borderColor": "#ffffff",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#ffffff",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "columnStyles": {
+          "alignment": {
+            "0": "center",
+            "1": "center",
+            "2": "center"
+          }
+        },
+        "required": false,
+        "readOnly": true
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 297,
+    "height": 210,
+    "padding": [
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  "pdfmeVersion": "6.0.6"
+}

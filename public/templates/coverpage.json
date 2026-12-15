@@ -1,0 +1,2153 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "bg_page",
+        "type": "rectangle",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 210,
+        "height": 297,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#ffffff",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "emblem_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 10
+        },
+        "width": 16,
+        "height": 16,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.6,
+        "borderColor": "#1e3a8a",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "emblem",
+        "type": "image",
+        "position": {
+          "x": 12,
+          "y": 10
+        },
+        "width": 16,
+        "height": 16,
+        "content": "",
+        "fit": "contain"
+      },
+      {
+        "name": "gp_logo_box",
+        "type": "rectangle",
+        "position": {
+          "x": 182,
+          "y": 10
+        },
+        "width": 16,
+        "height": 16,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.6,
+        "borderColor": "#1e3a8a",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "gp_logo",
+        "type": "image",
+        "position": {
+          "x": 182,
+          "y": 10
+        },
+        "width": 16,
+        "height": 16,
+        "content": "",
+        "fit": "contain"
+      },
+      {
+        "name": "office_line",
+        "type": "text",
+        "content": "OFFICE OF THE GRAM PANCHAYAT",
+        "position": {
+          "x": 34,
+          "y": 11
+        },
+        "width": 142,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 6.8,
+        "lineHeight": 1,
+        "characterSpacing": 0.8,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "gp_name",
+        "type": "text",
+        "content": "{{gpnameUpper}}",
+        "position": {
+          "x": 34,
+          "y": 15.2
+        },
+        "width": 142,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 0.4,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSansJP"
+      },
+      {
+        "name": "gp_addr",
+        "type": "text",
+        "content": "{{blockname}} Block, {{district}}, {{state}}{{pincodeSuffix}}",
+        "position": {
+          "x": 34,
+          "y": 22.5
+        },
+        "width": 142,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 6.6,
+        "lineHeight": 1,
+        "characterSpacing": 0.2,
+        "fontColor": "#475569",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "header_rule_1",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 30
+        },
+        "width": 186,
+        "height": 0.8,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "header_rule_2",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 31.8
+        },
+        "width": 186,
+        "height": 0.3,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "title_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 36
+        },
+        "width": 186,
+        "height": 11,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.6,
+        "borderColor": "#1e3a8a",
+        "color": "#eff6ff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "title_text",
+        "type": "text",
+        "content": "PROJECT COVER SHEET",
+        "position": {
+          "x": 12,
+          "y": 36
+        },
+        "width": 186,
+        "height": 11,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1,
+        "characterSpacing": 1.5,
+        "fontColor": "#1e3a8a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "NotoSansJP"
+      },
+      {
+        "name": "sec_a_bar",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 52
+        },
+        "width": 186,
+        "height": 7,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "sec_a_title",
+        "type": "text",
+        "content": "A.   PROJECT IDENTIFICATION",
+        "position": {
+          "x": 15,
+          "y": 52
+        },
+        "width": 180,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#ffffff",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a1_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 61
+        },
+        "width": 48,
+        "height": 13,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "a1_label",
+        "type": "text",
+        "content": "Name of Work",
+        "position": {
+          "x": 14,
+          "y": 61
+        },
+        "width": 44,
+        "height": 13,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a1_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 60,
+          "y": 61
+        },
+        "width": 138,
+        "height": 13,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "workname",
+        "type": "text",
+        "content": "Installation of a water vending machine with a solar system at {{postOffice}} Primary Health Sub Centre in {{gpnameinshort}}.",
+        "position": {
+          "x": 62.5,
+          "y": 61
+        },
+        "width": 133,
+        "height": 13,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 8,
+        "lineHeight": 1.35,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a2_l_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 76
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "a2_l_label",
+        "type": "text",
+        "content": "Activity Code",
+        "position": {
+          "x": 14,
+          "y": 76
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a2_l_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 52,
+          "y": 76
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "activitycode",
+        "type": "text",
+        "content": "485858524",
+        "position": {
+          "x": 54,
+          "y": 76
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a2_r_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 107,
+          "y": 76
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "a2_r_label",
+        "type": "text",
+        "content": "Financial Year",
+        "position": {
+          "x": 109,
+          "y": 76
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a2_r_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 147,
+          "y": 76
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "financialyear",
+        "type": "text",
+        "content": "2023-2024",
+        "position": {
+          "x": 149,
+          "y": 76
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a3_l_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 85.5
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "a3_l_label",
+        "type": "text",
+        "content": "Fund",
+        "position": {
+          "x": 14,
+          "y": 85.5
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a3_l_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 52,
+          "y": 85.5
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "fund",
+        "type": "text",
+        "content": "5th SFC",
+        "position": {
+          "x": 54,
+          "y": 85.5
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a3_r_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 107,
+          "y": 85.5
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "a3_r_label",
+        "type": "text",
+        "content": "Work Sl No",
+        "position": {
+          "x": 109,
+          "y": 85.5
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "a3_r_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 147,
+          "y": 85.5
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "workslno",
+        "type": "text",
+        "content": "22 out of 26",
+        "position": {
+          "x": 149,
+          "y": 85.5
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "sec_b_bar",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 98
+        },
+        "width": 186,
+        "height": 7,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "sec_b_title",
+        "type": "text",
+        "content": "B.   NIT & WORK ORDER DETAILS",
+        "position": {
+          "x": 15,
+          "y": 98
+        },
+        "width": 180,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#ffffff",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b1_l_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 107
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "b1_l_label",
+        "type": "text",
+        "content": "NIT Memo No",
+        "position": {
+          "x": 14,
+          "y": 107
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b1_l_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 52,
+          "y": 107
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "nitmemo",
+        "type": "text",
+        "content": "141/{{gpcode}}/2024",
+        "position": {
+          "x": 54,
+          "y": 107
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b1_r_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 107,
+          "y": 107
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "b1_r_label",
+        "type": "text",
+        "content": "NIT Date",
+        "position": {
+          "x": 109,
+          "y": 107
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b1_r_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 147,
+          "y": 107
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "nitdate",
+        "type": "text",
+        "content": "24/03/2024",
+        "position": {
+          "x": 149,
+          "y": 107
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b2_l_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 116.5
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "b2_l_label",
+        "type": "text",
+        "content": "W.O. Memo No",
+        "position": {
+          "x": 14,
+          "y": 116.5
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b2_l_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 52,
+          "y": 116.5
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "workordermemo",
+        "type": "text",
+        "content": "141/{{gpcode}}/2024",
+        "position": {
+          "x": 54,
+          "y": 116.5
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b2_r_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 107,
+          "y": 116.5
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "b2_r_label",
+        "type": "text",
+        "content": "W.O. Date",
+        "position": {
+          "x": 109,
+          "y": 116.5
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b2_r_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 147,
+          "y": 116.5
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "workorderdate",
+        "type": "text",
+        "content": "24/03/2024",
+        "position": {
+          "x": 149,
+          "y": 116.5
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b3_l_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 126
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "b3_l_label",
+        "type": "text",
+        "content": "Agreement No",
+        "position": {
+          "x": 14,
+          "y": 126
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b3_l_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 52,
+          "y": 126
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "agrementdetails",
+        "type": "text",
+        "content": "141/{{gpcode}}/2024",
+        "position": {
+          "x": 54,
+          "y": 126
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b3_r_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 107,
+          "y": 126
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "b3_r_label",
+        "type": "text",
+        "content": "Completion Date",
+        "position": {
+          "x": 109,
+          "y": 126
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "b3_r_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 147,
+          "y": 126
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "workcompletation",
+        "type": "text",
+        "content": "14/05/2025",
+        "position": {
+          "x": 149,
+          "y": 126
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "sec_c_bar",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 138
+        },
+        "width": 186,
+        "height": 7,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "sec_c_title",
+        "type": "text",
+        "content": "C.   AGENCY DETAILS",
+        "position": {
+          "x": 15,
+          "y": 138
+        },
+        "width": 180,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#ffffff",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "c1_l_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 147
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "c1_l_label",
+        "type": "text",
+        "content": "Name of Agency",
+        "position": {
+          "x": 14,
+          "y": 147
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "c1_l_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 52,
+          "y": 147
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": false,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "agencyname",
+        "type": "text",
+        "content": "Sujay Mondal",
+        "position": {
+          "x": 54,
+          "y": 147
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "c1_r_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 107,
+          "y": 147
+        },
+        "width": 40,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "c1_r_label",
+        "type": "text",
+        "content": "Mobile No",
+        "position": {
+          "x": 109,
+          "y": 147
+        },
+        "width": 36,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "c1_r_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 147,
+          "y": 147
+        },
+        "width": 51,
+        "height": 7.5,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "agencymobile",
+        "type": "text",
+        "content": "8942805098",
+        "position": {
+          "x": 149,
+          "y": 147
+        },
+        "width": 47,
+        "height": 7.5,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "c2_label_box",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 156
+        },
+        "width": 48,
+        "height": 9,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#f1f5f9",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "c2_label",
+        "type": "text",
+        "content": "Address",
+        "position": {
+          "x": 14,
+          "y": 156
+        },
+        "width": 44,
+        "height": 9,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "c2_value_box",
+        "type": "rectangle",
+        "position": {
+          "x": 60,
+          "y": 156
+        },
+        "width": 138,
+        "height": 9,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.4,
+        "borderColor": "#94a3b8",
+        "color": "#ffffff",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "agencydetails",
+        "type": "text",
+        "content": "{{gpnameinshort}}, {{gpaddress}}, {{state}}",
+        "position": {
+          "x": 62.5,
+          "y": 156
+        },
+        "width": 133,
+        "height": 9,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 8,
+        "lineHeight": 1.3,
+        "characterSpacing": 0,
+        "fontColor": "#0f172a",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "sec_d_bar",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 169
+        },
+        "width": 186,
+        "height": 7,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "sec_d_title",
+        "type": "text",
+        "content": "D.   FUND DETAILS",
+        "position": {
+          "x": 15,
+          "y": 169
+        },
+        "width": 180,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#ffffff",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "fundetailstable",
+        "type": "table",
+        "position": {
+          "x": 12,
+          "y": 178
+        },
+        "width": 186,
+        "height": 14,
+        "content": "[[\"₹123,564.00\",\"₹123,564.00\",\"₹123,564.00\"]]",
+        "showHead": true,
+        "head": [
+          "Estimate Cost",
+          "Awarded Cost",
+          "Expenditure"
+        ],
+        "headWidthPercentages": [
+          33.33,
+          33.33,
+          33.34
+        ],
+        "tableStyles": {
+          "borderWidth": 0.3,
+          "borderColor": "#94a3b8"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 7.5,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#ffffff",
+          "borderColor": "#1e3a8a",
+          "backgroundColor": "#1e3a8a",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2.5,
+            "right": 2,
+            "bottom": 2.5,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 8,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#0f172a",
+          "borderColor": "#94a3b8",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#f8fafc",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2.5,
+            "right": 2,
+            "bottom": 2.5,
+            "left": 2
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false,
+        "columnWidths": [
+          62,
+          62,
+          62
+        ]
+      },
+      {
+        "name": "sec_e_bar",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 196
+        },
+        "width": 186,
+        "height": 7,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "sec_e_title",
+        "type": "text",
+        "content": "E.   PAYMENT DETAILS",
+        "position": {
+          "x": 15,
+          "y": 196
+        },
+        "width": 180,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#ffffff",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "paymentdetails",
+        "type": "table",
+        "position": {
+          "x": 12,
+          "y": 205
+        },
+        "width": 186,
+        "height": 13,
+        "content": "[[\"123456.00\",\"1234.00\",\"1113.00\",\"3634.00\",\"4567.00\",\"13214.00\",\"123456.00\",\"1st and Final Bill\"]]",
+        "showHead": true,
+        "head": [
+          "Gross Bill",
+          "IT",
+          "Cess",
+          "SD Money",
+          "GST",
+          "Total Deduction",
+          "Net Amount",
+          "Bill Type"
+        ],
+        "headWidthPercentages": [
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5,
+          12.5
+        ],
+        "tableStyles": {
+          "borderWidth": 0.3,
+          "borderColor": "#94a3b8"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 6,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.1,
+          "fontColor": "#ffffff",
+          "borderColor": "#1e3a8a",
+          "backgroundColor": "#1e3a8a",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2.5,
+            "right": 1,
+            "bottom": 2.5,
+            "left": 1
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 6.5,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#0f172a",
+          "borderColor": "#94a3b8",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#f8fafc",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 2.5,
+            "right": 1,
+            "bottom": 2.5,
+            "left": 1
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": false,
+        "columnWidths": [
+          23.25,
+          23.25,
+          23.25,
+          23.25,
+          23.25,
+          23.25,
+          23.25,
+          23.25
+        ]
+      },
+      {
+        "name": "sec_f_bar",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 223
+        },
+        "width": 186,
+        "height": 7,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0,
+        "borderColor": "#1e3a8a",
+        "color": "#1e3a8a",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "sec_f_title",
+        "type": "text",
+        "content": "F.   SITE PHOTOGRAPHS",
+        "position": {
+          "x": 15,
+          "y": 223
+        },
+        "width": 180,
+        "height": 7,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 7.5,
+        "lineHeight": 1,
+        "characterSpacing": 1,
+        "fontColor": "#ffffff",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "static_onset",
+        "type": "text",
+        "content": "Onset Photograph",
+        "position": {
+          "x": 12,
+          "y": 233
+        },
+        "width": 58,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0.2,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "box_onset",
+        "type": "rectangle",
+        "position": {
+          "x": 12,
+          "y": 239
+        },
+        "width": 58,
+        "height": 38,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.6,
+        "borderColor": "#94a3b8",
+        "color": "#f8fafc",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "photo_onset",
+        "type": "image",
+        "position": {
+          "x": 12,
+          "y": 239
+        },
+        "width": 58,
+        "height": 38,
+        "content": "",
+        "fit": "cover"
+      },
+      {
+        "name": "onset_label",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 12,
+          "y": 278
+        },
+        "width": 58,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 6.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#b91c1c",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "static_ongoing",
+        "type": "text",
+        "content": "Ongoing Photograph",
+        "position": {
+          "x": 76,
+          "y": 233
+        },
+        "width": 58,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0.2,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "box_ongoing",
+        "type": "rectangle",
+        "position": {
+          "x": 76,
+          "y": 239
+        },
+        "width": 58,
+        "height": 38,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.6,
+        "borderColor": "#94a3b8",
+        "color": "#f8fafc",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "photo_ongoing",
+        "type": "image",
+        "position": {
+          "x": 76,
+          "y": 239
+        },
+        "width": 58,
+        "height": 38,
+        "content": "",
+        "fit": "cover"
+      },
+      {
+        "name": "ongoing_label",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 76,
+          "y": 278
+        },
+        "width": 58,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 6.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#b91c1c",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "static_complete",
+        "type": "text",
+        "content": "Completed Photograph",
+        "position": {
+          "x": 140,
+          "y": 233
+        },
+        "width": 58,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 7,
+        "lineHeight": 1,
+        "characterSpacing": 0.2,
+        "fontColor": "#334155",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "box_complete",
+        "type": "rectangle",
+        "position": {
+          "x": 140,
+          "y": 239
+        },
+        "width": 58,
+        "height": 38,
+        "rotate": 0,
+        "opacity": 1,
+        "borderWidth": 0.6,
+        "borderColor": "#94a3b8",
+        "color": "#f8fafc",
+        "readOnly": true,
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "photo_complete",
+        "type": "image",
+        "position": {
+          "x": 140,
+          "y": 239
+        },
+        "width": 58,
+        "height": 38,
+        "content": "",
+        "fit": "cover"
+      },
+      {
+        "name": "complete_label",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 140,
+          "y": 278
+        },
+        "width": 58,
+        "height": 4.5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 6.5,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#b91c1c",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Roboto"
+      },
+      {
+        "name": "field20",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 200,
+          "y": 200
+        },
+        "width": 0,
+        "height": 0,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 1,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#ffffff",
+        "fontName": "Roboto",
+        "backgroundColor": "",
+        "opacity": 0,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "pdfmeVersion": "6.2.5"
+}

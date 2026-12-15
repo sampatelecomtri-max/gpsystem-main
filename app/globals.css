@@ -1,0 +1,315 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Lato:wght@100;300;400;700;900&family=Manrope:wght@200;300;400;500;600;700;800&family=Roboto:wght@400&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+}
+
+/* ---------------- RESET ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* ---------------- BODY ---------------- */
+body {
+  @apply antialiased;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans);
+}
+
+/* ---------------- LOADER ---------------- */
+.loader {
+  width: 50px;
+  --b: 8px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 1px;
+  background: conic-gradient(#0000 10%, hsl(30 100% 50%)) content-box;
+  -webkit-mask:
+    repeating-conic-gradient(#0000 0deg, #000 1deg 20deg, #0000 21deg 36deg),
+    radial-gradient(farthest-side,#0000 calc(100% - var(--b) - 1px),#000 calc(100% - var(--b)));
+  -webkit-mask-composite: destination-in;
+  mask-composite: intersect;
+  animation: l4 1s infinite steps(10);
+}
+
+@keyframes l4 {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+.pause-animation {
+  animation-play-state: paused !important;
+}
+
+/* ---------------- SCROLLBAR ---------------- */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: hsla(30, 80%, 60%, 0.3);
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  transition: background-color 0.2s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: hsla(30, 80%, 60%, 0.6);
+}
+
+/* ---------------- THEME VARIABLES ---------------- */
+@layer utilities {
+  :root {
+    --background: 30 40% 98%;
+    --foreground: 20 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 25% 15%;
+
+    /* SAFFRON/ORANGE PRIMARY */
+    --primary: 30 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 30% 94%;
+    --secondary-foreground: 20 20% 20%;
+
+    --muted: 30 30% 94%;
+    --muted-foreground: 20 10% 40%;
+
+    --accent: 30 80% 90%;
+    --accent-foreground: 30 70% 25%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 25% 88%;
+    --input: 30 25% 88%;
+    --ring: 30 100% 50%;
+
+    --radius: 0.4rem;
+
+    --chart-1: 30 100% 50%;
+    --chart-2: 35 90% 55%;
+    --chart-3: 40 85% 60%;
+    --chart-4: 25 95% 45%;
+    --chart-5: 45 80% 65%;
+  }
+
+  .dark {
+    --background: 20 40% 8%;
+    --foreground: 30 40% 96%;
+
+    --card: 20 35% 12%;
+    --card-foreground: 30 40% 96%;
+
+    --primary: 30 95% 55%;
+    --primary-foreground: 20 40% 10%;
+
+    --secondary: 20 25% 18%;
+    --secondary-foreground: 30 40% 96%;
+
+    --muted: 20 25% 18%;
+    --muted-foreground: 30 20% 70%;
+
+    --accent: 30 30% 20%;
+    --accent-foreground: 30 40% 96%;
+
+    --border: 20 25% 22%;
+    --input: 20 25% 22%;
+    --ring: 30 95% 55%;
+  }
+
+  /* ---------------- COMPONENT UTILITIES ---------------- */
+  .input-class {
+    @apply rounded-md border bg-white px-3 py-2
+           focus:border-primary focus:ring-2 focus:ring-primary/20;
+  }
+
+  .form-btn {
+    @apply bg-primary text-white rounded-md px-4 py-2
+           hover:opacity-90 shadow-sm transition-all;
+  }
+
+  .glassmorphism {
+    @apply bg-white/75 backdrop-blur-xl border border-white/30 shadow-[0_8px_32px_0_rgba(31,38,135,0.03)];
+  }
+
+  .transition-premium {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .table-cell {
+    @apply px-4 py-3 text-sm border-b;
+  }
+
+  .hover-scale {
+    @apply transition-transform hover:scale-[1.01];
+  }
+}
+
+/* ---------------- TYPOGRAPHY ---------------- */
+h1,
+h2,
+h3 {
+  @apply font-semibold tracking-tight;
+}
+
+/* ---------------- DATE PICKER ---------------- */
+.react-datepicker {
+  @apply border rounded-md shadow-lg;
+}
+
+.react-datepicker__header {
+  @apply bg-gray-50 border-b rounded-t-md;
+}
+
+.react-datepicker-popper {
+  z-index: 50 !important;
+}
+
+.react-datepicker__time-container {
+  width: 120px;
+}
+
+.react-datepicker__time-box {
+  width: 100% !important;
+}
+
+/* ---------------- PHONE INPUT ---------------- */
+.phone-input .PhoneInputInput {
+  @apply focus:ring-primary/20 focus:border-primary;
+}
+
+/* ---------------- PRINT ---------------- */
+@media print {
+  @page {
+    size: auto;
+    margin: 8mm 10mm 8mm 10mm;
+  }
+
+  body {
+    visibility: visible !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide common non-printable elements */
+  header,
+  footer,
+  nav,
+  aside,
+  .no-print,
+  .print-hide {
+    display: none !important;
+  }
+
+  .print-area {
+    visibility: visible !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    display: block !important;
+  }
+
+  .print-area * {
+    visibility: visible !important;
+  }
+
+  .print-area table,
+  .print-area th,
+  .print-area td {
+    border-color: #000000 !important;
+  }
+}
+
+/* ---------------- ANIMATIONS ---------------- */
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+  padding-right: 100%;
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+@keyframes pulse-subtle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}

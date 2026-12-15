@@ -1,0 +1,976 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "field1",
+        "type": "text",
+        "content": "{{gpnameUpper}}, {{blocknameUpper}}, {{districtUpper}}",
+        "position": {
+          "x": 10,
+          "y": 8
+        },
+        "width": 277,
+        "height": 6,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 14,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#1a365d",
+        "backgroundColor": "#e2e8f0",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold",
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "field2",
+        "type": "text",
+        "content": "Scrutiny Report of Tender Papers for NIT No. 134/{{gpcode}}/2024  Dated: 22-10-2024 Sl No. 1   ( 1st Call)",
+        "position": {
+          "x": 10,
+          "y": 16
+        },
+        "width": 277,
+        "height": 5,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#f7fafc",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "readOnly": false,
+        "required": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field3",
+        "type": "text",
+        "content": "Name of the Work: ",
+        "position": {
+          "x": 10,
+          "y": 24
+        },
+        "width": 35.98,
+        "height": 3.97,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field4",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 44.42,
+          "y": 24.53
+        },
+        "width": 241.83,
+        "height": 3.97,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#3182ce",
+        "backgroundColor": "#ebf8ff",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field5",
+        "type": "line",
+        "position": {
+          "x": 10,
+          "y": 29
+        },
+        "width": 277,
+        "height": 0.8,
+        "rotate": 0,
+        "opacity": 1,
+        "readOnly": true,
+        "color": "#2b6cb0",
+        "required": false,
+        "content": ""
+      },
+      {
+        "name": "field6",
+        "type": "text",
+        "content": "Last Date of Dropping:",
+        "position": {
+          "x": 10,
+          "y": 32
+        },
+        "width": 50,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#4a5568",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field7",
+        "type": "text",
+        "content": "Date of Opening",
+        "position": {
+          "x": 110,
+          "y": 32
+        },
+        "width": 35,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#4a5568",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field32",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 60,
+          "y": 32
+        },
+        "width": 50,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#f7fafc",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field33",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 145,
+          "y": 32
+        },
+        "width": 50,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#f7fafc",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field34",
+        "type": "text",
+        "content": "Fund:",
+        "position": {
+          "x": 200,
+          "y": 32
+        },
+        "width": 15,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#4a5568",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field35",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 215,
+          "y": 32
+        },
+        "width": 40,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#f7fafc",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field19",
+        "type": "text",
+        "content": "AMOUNT PUT TO TENDER NOTICE:",
+        "position": {
+          "x": 10,
+          "y": 38
+        },
+        "width": 60,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field20",
+        "type": "text",
+        "content": "300,000.00",
+        "position": {
+          "x": 70,
+          "y": 38
+        },
+        "width": 25,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#e6fffa",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field21",
+        "type": "text",
+        "content": "EARNEST MONEY:",
+        "position": {
+          "x": 100,
+          "y": 38
+        },
+        "width": 30,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "emd",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 130,
+          "y": 38
+        },
+        "width": 20,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#e6fffa",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field23",
+        "type": "text",
+        "content": "PARTICIPATION CHARGE:",
+        "position": {
+          "x": 152,
+          "y": 39
+        },
+        "width": 40,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "pcharge",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 195,
+          "y": 38
+        },
+        "width": 25,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#e6fffa",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field25",
+        "type": "text",
+        "content": "ESTIMATED AMOUNT:",
+        "position": {
+          "x": 223,
+          "y": 39
+        },
+        "width": 35,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field31",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 260,
+          "y": 38
+        },
+        "width": 27,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#e6fffa",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field17",
+        "type": "text",
+        "content": "PLACE OF OPENING TENDER:",
+        "position": {
+          "x": 10,
+          "y": 44
+        },
+        "width": 50,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field18",
+        "type": "text",
+        "content": "{{gpnameUpper}} OFFICE",
+        "position": {
+          "x": 55.5,
+          "y": 44.26
+        },
+        "width": 70,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 8,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#f7fafc",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field15",
+        "type": "table",
+        "position": {
+          "x": 129,
+          "y": 44
+        },
+        "width": 55.56,
+        "height": 7.81024,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "CREDENTIAL"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0.5,
+          "borderColor": "#2b6cb0"
+        },
+        "headStyles": {
+          "fontName": "Helvetica-Bold",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#ffffff",
+          "borderColor": "#2b6cb0",
+          "backgroundColor": "#2b6cb0",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Helvetica",
+          "fontSize": 8,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#2d3748",
+          "borderColor": "#2b6cb0",
+          "backgroundColor": "#ebf8ff",
+          "alternateBackgroundColor": "#f7fafc",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field16",
+        "type": "table",
+        "position": {
+          "x": 184.36,
+          "y": 43.79
+        },
+        "width": 47.36,
+        "height": 7.81024,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "VALIDITY"
+        ],
+        "headWidthPercentages": [
+          100
+        ],
+        "tableStyles": {
+          "borderWidth": 0.5,
+          "borderColor": "#38a169"
+        },
+        "headStyles": {
+          "fontName": "Helvetica-Bold",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#ffffff",
+          "borderColor": "#38a169",
+          "backgroundColor": "#38a169",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 2,
+            "right": 2,
+            "bottom": 2,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Helvetica",
+          "fontSize": 8,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#2d3748",
+          "borderColor": "#38a169",
+          "backgroundColor": "#f0fff4",
+          "alternateBackgroundColor": "#f7fafc",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 3
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "agencytable",
+        "type": "table",
+        "position": {
+          "x": 10,
+          "y": 52
+        },
+        "width": 277,
+        "height": 9.927039999999998,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "SL NO.",
+          "Name of Agency",
+          "Participation Charge",
+          "Earnest Money",
+          "60% Credential Amt",
+          "Work Order",
+          "Payment Certificate",
+          "Completion Certificate",
+          "IT Return",
+          "GST",
+          "Trade License",
+          "PT",
+          "By-Law",
+          "Qualified (Y/N)",
+          "Remark"
+        ],
+        "headWidthPercentages": [
+          4,
+          20,
+          8,
+          7,
+          9,
+          4,
+          5,
+          6,
+          4,
+          4,
+          5,
+          4,
+          4,
+          5,
+          8
+        ],
+        "tableStyles": {
+          "borderWidth": 0.5,
+          "borderColor": "#2d3748"
+        },
+        "headStyles": {
+          "fontName": "Helvetica-Bold",
+          "fontSize": 7,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#ffffff",
+          "borderColor": "#2d3748",
+          "backgroundColor": "#2d3748",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 2,
+            "right": 1,
+            "bottom": 2,
+            "left": 1
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Helvetica",
+          "fontSize": 8,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#2d3748",
+          "borderColor": "#e2e8f0",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#f7fafc",
+          "borderWidth": {
+            "top": 0.3,
+            "right": 0.3,
+            "bottom": 0.3,
+            "left": 0.3
+          },
+          "padding": {
+            "top": 2,
+            "right": 1,
+            "bottom": 2,
+            "left": 1
+          }
+        },
+        "columnStyles": {
+          "alignment": {
+            "1": "left"
+          },
+          "fontColor": {
+            "4": "#38a169",
+            "5": "#38a169",
+            "6": "#38a169",
+            "7": "#38a169",
+            "8": "#38a169",
+            "9": "#38a169",
+            "10": "#38a169",
+            "11": "#38a169",
+            "12": "#38a169",
+            "13": "#38a169"
+          }
+        },
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field26",
+        "type": "text",
+        "content": "Full Signature with date of Authorized Employee/Custodian who are present at the time of opening Technical Bid",
+        "position": {
+          "x": 10,
+          "y": 63
+        },
+        "width": 277,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#4a5568",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field28",
+        "type": "text",
+        "content": "Note of acceptance/rejection of the Technical Bid",
+        "position": {
+          "x": 10,
+          "y": 113.16
+        },
+        "width": 277,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 11,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": true,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field29",
+        "type": "text",
+        "content": "",
+        "position": {
+          "x": 10,
+          "y": 118.54
+        },
+        "width": 277,
+        "height": 8,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#2d3748",
+        "backgroundColor": "#fef5e7",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Helvetica"
+      },
+      {
+        "name": "field30",
+        "type": "text",
+        "content": "Full Signature of Sanchalaks', Artha-O-Parikalpana Upa-Samiti",
+        "position": {
+          "x": 10,
+          "y": 129.27
+        },
+        "width": 120,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 9,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#4a5568",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Helvetica-Bold"
+      },
+      {
+        "name": "field36",
+        "type": "table",
+        "position": {
+          "x": 10,
+          "y": 102.01
+        },
+        "width": 277,
+        "height": 5.1752,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "Sig. of the Executive Assistant ",
+          "Sig. of the Secretary",
+          "Sig. of the Nirman Sahayak ",
+          " Authorised Signatory"
+        ],
+        "headWidthPercentages": [
+          22.5,
+          22.5,
+          30,
+          25
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#000000"
+        },
+        "headStyles": {
+          "fontName": "Roboto",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#2d3748",
+          "borderColor": "",
+          "backgroundColor": "#f7fafc",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 1,
+            "right": 3,
+            "bottom": 1,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Roboto",
+          "fontSize": 13,
+          "characterSpacing": 0,
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#888888",
+          "backgroundColor": "",
+          "alternateBackgroundColor": "#f5f5f5",
+          "borderWidth": {
+            "top": 0.1,
+            "right": 0.1,
+            "bottom": 0.1,
+            "left": 0.1
+          },
+          "padding": {
+            "top": 5,
+            "right": 5,
+            "bottom": 5,
+            "left": 5
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": true
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 297,
+    "height": 210,
+    "padding": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  "pdfmeVersion": "5.4.1"
+}

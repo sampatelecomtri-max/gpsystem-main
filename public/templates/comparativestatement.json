@@ -1,0 +1,412 @@
+{
+  "schemas": [
+    [
+      {
+        "name": "agencytable",
+        "type": "table",
+        "position": {
+          "x": 10,
+          "y": 62.68
+        },
+        "width": 277,
+        "height": 14.4672,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "SL NO.",
+          "Name of Agency",
+          "Estimated Rate",
+          "Quoted Percentage",
+          "Rate",
+          "Quoted Rate in Figures and Words (Iteration 0)"
+        ],
+        "headWidthPercentages": [
+          7.692307692307694,
+          24.543281628284447,
+          14.429440896058738,
+          9.913747504042341,
+          11.030831382891476,
+          32.3903908964153
+        ],
+        "tableStyles": {
+          "borderWidth": 0.5,
+          "borderColor": "#064e3b"
+        },
+        "headStyles": {
+          "fontName": "Times-Bold",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#ffffff",
+          "borderColor": "#064e3b",
+          "backgroundColor": "#065f46",
+          "borderWidth": {
+            "top": 0.5,
+            "right": 0.5,
+            "bottom": 0.5,
+            "left": 0.5
+          },
+          "padding": {
+            "top": 3,
+            "right": 2,
+            "bottom": 3,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Times-Roman",
+          "fontSize": 9,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1.2,
+          "fontColor": "#1f2937",
+          "borderColor": "#d1fae5",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#f0fdf4",
+          "borderWidth": {
+            "top": 0.3,
+            "right": 0.3,
+            "bottom": 0.3,
+            "left": 0.3
+          },
+          "padding": {
+            "top": 3,
+            "right": 2,
+            "bottom": 3,
+            "left": 2
+          }
+        },
+        "columnStyles": {
+          "alignment": {
+            "1": "left"
+          }
+        },
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field30",
+        "type": "text",
+        "content": "Full Signature of Sanchalaks, Artha-O-Parikalpana Upa-Samiti",
+        "position": {
+          "x": 13.44,
+          "y": 108.91
+        },
+        "width": 120,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "characterSpacing": 0,
+        "fontColor": "#065f46",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": true,
+        "fontName": "Times-Bold"
+      },
+      {
+        "name": "field36",
+        "type": "table",
+        "position": {
+          "x": 10,
+          "y": 100.04
+        },
+        "width": 277,
+        "height": 9.528,
+        "content": "[]",
+        "showHead": true,
+        "head": [
+          "Signature of Executive Assistant",
+          "Signature of Secretary",
+          "Signature of Nirman Sahayak",
+          "Authorised Signatory"
+        ],
+        "headWidthPercentages": [
+          22.5,
+          22.5,
+          30,
+          25
+        ],
+        "tableStyles": {
+          "borderWidth": 0,
+          "borderColor": "#065f46"
+        },
+        "headStyles": {
+          "fontName": "Times-Bold",
+          "fontSize": 10,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#065f46",
+          "borderColor": "#065f46",
+          "backgroundColor": "#d1fae5",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 3,
+            "right": 3,
+            "bottom": 3,
+            "left": 2
+          }
+        },
+        "bodyStyles": {
+          "fontName": "Times-Roman",
+          "fontSize": 12,
+          "characterSpacing": 0,
+          "alignment": "center",
+          "verticalAlignment": "middle",
+          "lineHeight": 1,
+          "fontColor": "#000000",
+          "borderColor": "#065f46",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#f0fdf4",
+          "borderWidth": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "padding": {
+            "top": 8,
+            "right": 5,
+            "bottom": 8,
+            "left": 5
+          }
+        },
+        "columnStyles": {},
+        "required": false,
+        "readOnly": true
+      },
+      {
+        "name": "field4",
+        "type": "text",
+        "content": "COMPARATIVE STATEMENT",
+        "position": {
+          "x": 10.58,
+          "y": 8
+        },
+        "width": 276.42,
+        "height": 12,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 20,
+        "lineHeight": 1,
+        "characterSpacing": 0.5,
+        "fontColor": "#065f46",
+        "fontName": "Times-Bold",
+        "backgroundColor": "#ecfdf5",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": true,
+        "underlineColor": "#064e3b",
+        "required": false,
+        "readOnly": false,
+        "dynamicFontSize": {
+          "min": 4,
+          "max": 72,
+          "fit": "vertical"
+        }
+      },
+      {
+        "name": "field5",
+        "type": "text",
+        "content": "SCHEDULE OF WORK / ITEM(S)",
+        "position": {
+          "x": 10,
+          "y": 55.91
+        },
+        "width": 276.75,
+        "height": 6.35,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 13,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#065f46",
+        "fontName": "Times-Bold",
+        "backgroundColor": "#bbf7d0",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "border": {
+          "top": 1,
+          "right": 1,
+          "bottom": 1,
+          "left": 1,
+          "color": "#064e3b"
+        },
+        "padding": {
+          "top": 2,
+          "right": 2,
+          "bottom": 2,
+          "left": 2
+        },
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field6",
+        "type": "text",
+        "content": "Tender Inviting Authority: {{gpnameUpper}}, {{gpaddress}}",
+        "position": {
+          "x": 10,
+          "y": 21.7
+        },
+        "width": 277,
+        "height": 7.41,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#065f46",
+        "fontName": "Times-Bold",
+        "backgroundColor": "#f0fdf4",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field7",
+        "type": "text",
+        "content": "Name of Work: SOLAR LIGHT NEAR THE HOUSE OF CHHADEK SARKAR, NURUL SARKAR, FARUK SARKAR, SARIFUDDIN SARKAR, SIRAJUL SARKAR, MALINI BARMAN, ABUL SARKAR AT MINAPARA",
+        "position": {
+          "x": 10,
+          "y": 40.02
+        },
+        "width": 277,
+        "height": 15.35,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "fontSize": 11,
+        "lineHeight": 1.1,
+        "characterSpacing": 0,
+        "fontColor": "#064e3b",
+        "fontName": "Times-Roman",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field8",
+        "type": "text",
+        "content": "Lowest Amount Quoted BY: NUR CONSTRUCTION (₹1,74,825.00)",
+        "position": {
+          "x": 10,
+          "y": 77.79
+        },
+        "width": 277,
+        "height": 5.03,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#065f46",
+        "fontName": "Times-Bold",
+        "backgroundColor": "#dcfce7",
+        "border": {
+          "top": 1,
+          "right": 1,
+          "bottom": 1,
+          "left": 1,
+          "color": "#065f46",
+          "style": "dashed"
+        },
+        "padding": {
+          "top": 2,
+          "right": 2,
+          "bottom": 2,
+          "left": 2
+        },
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field9",
+        "type": "text",
+        "content": "Tender Ref No: 140/{{gpcode}}/2025 | Date: 22.04.2025 | Sl No: 2",
+        "position": {
+          "x": 10,
+          "y": 32.22
+        },
+        "width": 276.47,
+        "height": 6.35,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 12,
+        "lineHeight": 1,
+        "characterSpacing": 0,
+        "fontColor": "#064e3b",
+        "fontName": "Times-Roman",
+        "backgroundColor": "#f0fdf4",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false
+      },
+      {
+        "name": "field14",
+        "type": "text",
+        "content": "OFFICIAL DOCUMENT",
+        "position": {
+          "x": 10,
+          "y": 3
+        },
+        "width": 277,
+        "height": 4,
+        "rotate": 0,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "fontSize": 8,
+        "lineHeight": 1,
+        "characterSpacing": 0.5,
+        "fontColor": "#4b5563",
+        "backgroundColor": "",
+        "opacity": 1,
+        "strikethrough": false,
+        "underline": false,
+        "required": false,
+        "readOnly": false,
+        "fontName": "Times-Italic"
+      }
+    ]
+  ],
+  "basePdf": {
+    "width": 297,
+    "height": 210,
+    "padding": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "staticSchema": []
+  },
+  "pdfmeVersion": "5.5.6"
+}
