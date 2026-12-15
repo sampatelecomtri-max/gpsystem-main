@@ -11,6 +11,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { DataTable } from "@/components/data-table";
 import { columns } from "./columns";
+import { MergeVendorDialog } from "./_components/merge-vendor-dialog";
 
 export default async function VendorViewPage() {
   const gpProfileId = await getActiveGpProfileId();
@@ -38,12 +39,15 @@ export default async function VendorViewPage() {
             </p>
           </div>
 
-          <Button asChild className="gap-2 rounded-lg">
-            <Link href="/admindashboard/manage-vendor/registration">
-              <Plus className="h-4 w-4" />
-              Add Vendor
-            </Link>
-          </Button>
+          <div className="flex flex-wrap items-center gap-3">
+            <MergeVendorDialog />
+            <Button asChild className="gap-2 rounded-lg">
+              <Link href="/admindashboard/manage-vendor/registration">
+                <Plus className="h-4 w-4" />
+                Add Vendor
+              </Link>
+            </Button>
+          </div>
         </div>
 
         {/* STATS */}
@@ -93,12 +97,15 @@ export default async function VendorViewPage() {
                 Start by adding your first vendor.
               </p>
 
-              <Button asChild className="mt-6 gap-2">
-                <Link href="/admindashboard/manage-vendor/add">
-                  <Plus className="h-4 w-4" />
-                  Add Vendor
-                </Link>
-              </Button>
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <MergeVendorDialog />
+                <Button asChild className="gap-2">
+                  <Link href="/admindashboard/manage-vendor/registration">
+                    <Plus className="h-4 w-4" />
+                    Add Vendor
+                  </Link>
+                </Button>
+              </div>
             </div>
           ) : (
             <div className="p-4">

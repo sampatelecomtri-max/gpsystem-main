@@ -663,7 +663,7 @@ enum AgencyCategory {
 
 model AgencyDetails {
   id                 String              @id @default(auto()) @map("_id") @db.ObjectId
-  name               String              @unique
+  name               String
   agencyType         AgencyType          @default(INDIVIDUAL)
   agencyCategory     AgencyCategory      @default(OTHER)
   proprietorName     String? // Added for farm agencies
@@ -686,6 +686,7 @@ model AgencyDetails {
   gpProfile   GPProfile? @relation(fields: [gpProfileId], references: [id])
 
   @@index([gpProfileId])
+  @@unique([gpProfileId, name])
 }
 
 model ApprovedActionPlanDetails {
