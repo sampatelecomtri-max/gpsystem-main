@@ -12,18 +12,22 @@ export default async function LoginPage() {
   const initialGp = gpProfiles.length > 0 && activeGp.id ? activeGp : null;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-white to-orange-50 relative">
-      {/* Background Pattern */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_24px]" />
+    <main className="min-h-screen bg-slate-50 relative flex flex-col justify-center overflow-hidden">
+      {/* Subtle Civic Top Accent Strip */}
+      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-orange-600 via-amber-500 to-emerald-600" />
 
-      {/* Decorative Elements */}
-      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-orange-500 via-orange-500 to-orange-500 opacity-20" />
-      <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-orange-500 via-orange-500 to-orange-500 opacity-20" />
+      {/* Subtle Architectural Grid & Soft Ambient Glow */}
+      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#0f172a08_1px,transparent_1px),linear-gradient(to_bottom,#0f172a08_1px,transparent_1px)] bg-[size:24px_24px]" />
+      <div className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 h-96 w-[48rem] rounded-full bg-orange-100/50 blur-3xl" />
 
       {/* Main Content */}
-      <div className="relative min-h-screen flex items-center justify-center p-4">
-        <LoginForm initialGp={initialGp} gpProfiles={gpProfiles} />
+      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        <LoginForm
+          initialGp={initialGp}
+          gpProfiles={gpProfiles}
+          layout="portal"
+        />
       </div>
-    </div>
+    </main>
   );
 }

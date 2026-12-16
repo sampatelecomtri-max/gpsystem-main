@@ -16,9 +16,9 @@ interface LoginModalProps {
 export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
-      <DialogContent className="sm:max-w-md p-0 overflow-hidden">
-        <DialogHeader className="p-0">
-          <DialogTitle className="sr-only">Login</DialogTitle>
+      <DialogContent className="sm:max-w-[440px] p-0 gap-0 border-0 bg-transparent shadow-none overflow-visible">
+        <DialogHeader className="sr-only">
+          <DialogTitle>Login</DialogTitle>
         </DialogHeader>
         <LoginForm />
       </DialogContent>
