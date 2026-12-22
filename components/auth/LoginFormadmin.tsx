@@ -20,10 +20,7 @@ import { RefreshCw, Lock, Mail, AlertCircle, CheckCircle } from "lucide-react"
 import { Checkbox } from "@/components/ui/checkbox"
 import { Label } from "@/components/ui/label"
 import { cn } from "@/lib/utils"
-
-import { useActiveGP } from "@/lib/hooks/use-active-gp"
 import type { GPInfo } from "@/constants/gpinfor"
-import { GPSelectorField } from "./GPSelectorField"
 
 const LoginSchema = z.object({
   email: z.string().email({ message: "Invalid email address" }),
@@ -31,7 +28,6 @@ const LoginSchema = z.object({
   captcha: z.string().length(6, { message: "CAPTCHA must be 6 characters" }),
   rememberMe: z.boolean().default(false),
   code: z.string().optional(),
-  gpProfileId: z.string().optional().nullable(),
 })
 
 interface LoginFormAdminProps {
@@ -39,11 +35,8 @@ interface LoginFormAdminProps {
   gpProfiles?: GPInfo[]
 }
 
-export default function LoginFormAdmin({ initialGp, gpProfiles: initialGpProfiles }: LoginFormAdminProps = {}) {
+export default function LoginFormAdmin(_props: LoginFormAdminProps = {}) {
   const searchParams = useSearchParams()
-  const { gpInfo, gpProfiles: fetchedGpProfiles, switchGp } = useActiveGP(initialGp)
-  const availableGps =
-    initialGpProfiles && initialGpProfiles.length > 0 ? initialGpProfiles : fetchedGpProfiles
   const [error, setError] = useState<string | undefined>("")
   const [success, setSuccess] = useState<string | undefined>("")
   const [isPending, startTransition] = useTransition()
@@ -62,15 +55,8 @@ export default function LoginFormAdmin({ initialGp, gpProfiles: initialGpProfile
       captcha: "",
       rememberMe: false,
       code: "",
-      gpProfileId: initialGp?.id || gpInfo.id || availableGps[0]?.id || undefined,
     },
   })
-
-  useEffect(() => {
-    if (!form.getValues("gpProfileId") && (gpInfo.id || availableGps[0]?.id)) {
-      form.setValue("gpProfileId", gpInfo.id || availableGps[0]?.id || undefined)
-    }
-  }, [gpInfo.id, availableGps, form])
 
   const generateCaptcha = () => {
     const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'
@@ -97,7 +83,7 @@ export default function LoginFormAdmin({ initialGp, gpProfiles: initialGpProfile
     }
 
     startTransition(() => {
-      adminLoginAction(values)
+      adminLoginAction({ ...values, gpProfileId: null })
         .then((data) => {
           if (data?.error) {
             setError(data.error)
@@ -121,10 +107,9 @@ export default function LoginFormAdmin({ initialGp, gpProfiles: initialGpProfile
         <CardTitle className="text-3xl font-bold bg-gradient-to-r from-primary to-orange-600 bg-clip-text text-transparent">
           Admin Portal
         </CardTitle>
-        {availableGps.length > 0 && gpInfo.id && (
-          <p className="text-sm font-medium text-primary">{gpInfo.gpname}</p>
-        )}
-        <p className="text-muted-foreground">Enter your credentials to continue</p>
+        <p className="text-muted-foreground text-sm">
+          Enter your credentials — your Gram Panchayat is detected automatically
+        </p>
       </CardHeader>
       
       <CardContent>
@@ -154,19 +139,6 @@ export default function LoginFormAdmin({ initialGp, gpProfiles: initialGpProfile
               />
             ) : (
               <>
-                {availableGps.length > 0 && (
-                  <GPSelectorField
-                    gpProfiles={availableGps}
-                    value={form.watch("gpProfileId") || gpInfo.id || ""}
-                    onChange={(val) => {
-                      form.setValue("gpProfileId", val)
-                      switchGp(val).catch(() => {})
-                    }}
-                    disabled={isPending}
-                    label="Gram Panchayat Name"
-                    placeholder="Select Gram Panchayat"
-                  />
-                )}
                 <FormField
                   control={form.control}
                   name="email"

@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useTransition, useEffect } from "react"
+import { useState, useTransition } from "react"
 import { zodResolver } from "@hookform/resolvers/zod"
 import * as z from "zod"
 import { useForm } from "react-hook-form"
@@ -19,10 +19,10 @@ import {
   ShieldCheck,
   Building2,
   Landmark,
-  MapPin,
   Shield,
   Users,
   Layers,
+  KeyRound,
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
@@ -46,15 +46,12 @@ import {
 import { cn } from "@/lib/utils"
 import { login, resendTwoFactorCode } from "@/action/login"
 import { DEFAULT_LOGIN_REDIRECT } from "@/routes"
-import { useActiveGP } from "@/lib/hooks/use-active-gp"
 import type { GPInfo } from "@/constants/gpinfor"
-import { GPBadgeAvatar, GPSelectorField } from "./GPSelectorField"
 
 const LoginSchema = z.object({
   email: z.string().email({ message: "Please enter a valid email address" }),
   password: z.string().min(6, { message: "Password must be at least 6 characters" }),
   code: z.string().optional(),
-  gpProfileId: z.string().optional().nullable(),
 })
 
 interface LoginFormProps {
@@ -65,23 +62,16 @@ interface LoginFormProps {
 }
 
 export default function LoginForm({
-  initialGp,
   gpProfiles: initialGpProfiles,
   defaultMode = "portal",
   layout = "card",
 }: LoginFormProps = {}) {
   const searchParams = useSearchParams()
-  const { gpInfo, gpProfiles: fetchedGpProfiles, switchGp } = useActiveGP(initialGp)
-  const availableGps =
-    initialGpProfiles && initialGpProfiles.length > 0 ? initialGpProfiles : fetchedGpProfiles
+  const activeGpCount = initialGpProfiles?.length ?? 0
 
   const urlMode = searchParams.get("mode") === "superadmin" ? "superadmin" : defaultMode
   const [loginMode, setLoginMode] = useState<"portal" | "superadmin">(urlMode)
   const isSuperAdminMode = loginMode === "superadmin"
-
-  const [lastPortalGpId, setLastPortalGpId] = useState<string>(
-    initialGp?.id || gpInfo.id || availableGps[0]?.id || ""
-  )
 
   const [error, setError] = useState<string | undefined>("")
   const [success, setSuccess] = useState<string | undefined>("")
@@ -105,38 +95,8 @@ export default function LoginForm({
       email: "",
       password: "",
       code: "",
-      gpProfileId:
-        urlMode === "superadmin"
-          ? null
-          : initialGp?.id || gpInfo.id || availableGps[0]?.id || undefined,
     },
   })
-
-  const watchedGpId = form.watch("gpProfileId")
-  const resolvedGpId = watchedGpId || lastPortalGpId || gpInfo.id || initialGp?.id
-  const activeSelectedGp =
-    availableGps.find((g) => g.id === resolvedGpId) ||
-    (availableGps.length > 0 ? availableGps[0] : null)
-
-  useEffect(() => {
-    if (isSuperAdminMode) {
-      form.setValue("gpProfileId", null)
-      return
-    }
-
-    const fallbackId = lastPortalGpId || initialGp?.id || gpInfo.id || availableGps[0]?.id
-    if (!form.getValues("gpProfileId") && fallbackId) {
-      form.setValue("gpProfileId", fallbackId)
-      setLastPortalGpId(fallbackId)
-    }
-  }, [isSuperAdminMode, lastPortalGpId, initialGp?.id, gpInfo.id, availableGps, form])
-
-  const handleSelectGp = (gpId: string) => {
-    setLastPortalGpId(gpId)
-    form.setValue("gpProfileId", gpId)
-    setError("")
-    switchGp(gpId).catch(() => {})
-  }
 
   const handleModeChange = (mode: "portal" | "superadmin") => {
     if (mode === loginMode || isLoading || isPending) return
@@ -145,13 +105,6 @@ export default function LoginForm({
     setSuccess("")
     setShowTwoFactor(false)
     form.setValue("code", "")
-    if (mode === "superadmin") {
-      form.setValue("gpProfileId", null)
-    } else {
-      const restoreId =
-        lastPortalGpId || initialGp?.id || gpInfo.id || availableGps[0]?.id || undefined
-      form.setValue("gpProfileId", restoreId)
-    }
   }
 
   const onSubmit = async (values: z.infer<typeof LoginSchema>) => {
@@ -159,10 +112,8 @@ export default function LoginForm({
     setSuccess("")
     setIsLoading(true)
 
-    const payload = isSuperAdminMode ? { ...values, gpProfileId: null } : values
-
     startTransition(() => {
-      login(payload)
+      login({ ...values, gpProfileId: null })
         .then((data) => {
           if (data && "error" in data) {
             if (showTwoFactor) {
@@ -245,8 +196,6 @@ export default function LoginForm({
               <div className="h-10 w-10 rounded-xl bg-slate-900 text-orange-400 flex items-center justify-center shadow-sm flex-shrink-0">
                 <ShieldCheck className="h-5 w-5" />
               </div>
-            ) : activeSelectedGp ? (
-              <GPBadgeAvatar gp={activeSelectedGp} size="md" />
             ) : (
               <div className="h-10 w-10 rounded-xl bg-orange-50 border border-orange-200 text-orange-600 flex items-center justify-center flex-shrink-0">
                 <Landmark className="h-5 w-5" />
@@ -257,17 +206,15 @@ export default function LoginForm({
                 {isSuperAdminMode ? "Platform Console" : "e-Gram Panchayat"}
               </p>
               <p className="text-sm font-semibold text-slate-900 truncate">
-                {isSuperAdminMode
-                  ? "Multi-GP Administration"
-                  : activeSelectedGp?.gpname || "Multi-GP Portal"}
+                {isSuperAdminMode ? "Multi-GP Administration" : "Unified Multi-GP Portal"}
               </p>
             </div>
           </Link>
 
-          {!isSuperAdminMode && availableGps.length > 1 && (
+          {!isSuperAdminMode && activeGpCount > 1 && (
             <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-medium text-slate-600 flex-shrink-0">
               <Layers className="h-3 w-3 text-orange-600" />
-              Multi-GP
+              Auto-GP
             </span>
           )}
         </div>
@@ -336,7 +283,7 @@ export default function LoginForm({
               ? `Enter the 6-digit verification code sent to ${form.getValues("email") || "your email"}`
               : isSuperAdminMode
               ? "Manage Gram Panchayat tenants, administrators, and global settings."
-              : "Select your Gram Panchayat and enter your credentials to continue."}
+              : "Enter your credentials — your Gram Panchayat workspace opens automatically."}
           </p>
         </div>
       </CardHeader>
@@ -344,57 +291,19 @@ export default function LoginForm({
       <CardContent className="px-6 sm:px-8 pb-7 pt-1">
         <Form {...form}>
           <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
-            {/* Multi-GP Selector or SuperAdmin Scope Notice */}
-            {!showTwoFactor && (
-              <>
-                {!isSuperAdminMode ? (
-                  availableGps.length > 0 ? (
-                    <div className="pb-1">
-                      <GPSelectorField
-                        gpProfiles={availableGps}
-                        value={form.watch("gpProfileId") || activeSelectedGp?.id || ""}
-                        onChange={handleSelectGp}
-                        disabled={isPending || isLoading}
-                        label="Select Gram Panchayat"
-                        placeholder="Choose your Gram Panchayat"
-                      />
-                    </div>
-                  ) : (
-                    <div className="rounded-xl border border-amber-200 bg-amber-50/70 px-3.5 py-2.5 text-xs text-amber-900 flex items-start gap-2.5">
-                      <Building2 className="h-4 w-4 text-amber-600 flex-shrink-0 mt-0.5" />
-                      <div>
-                        <p className="font-semibold">No active Gram Panchayat found</p>
-                        <p className="text-amber-800/80 mt-0.5">
-                          Switch to SuperAdmin mode to create and activate your first Gram Panchayat.
-                        </p>
-                      </div>
-                    </div>
-                  )
-                ) : (
-                  <div className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-700 flex items-start gap-2.5">
-                    <Shield className="h-4 w-4 text-orange-600 flex-shrink-0 mt-0.5" />
-                    <div>
-                      <p className="font-semibold text-slate-900">Global Multi-GP Scope</p>
-                      <p className="text-slate-500 mt-0.5">
-                        SuperAdmin accounts access all{" "}
-                        {availableGps.length > 0 ? `${availableGps.length} active ` : ""}
-                        Gram Panchayats without tenant lock.
-                      </p>
-                    </div>
-                  </div>
-                )}
-
-                <div className="relative py-1">
-                  <div className="absolute inset-0 flex items-center">
-                    <span className="w-full border-t border-slate-100" />
-                  </div>
-                  <div className="relative flex justify-start">
-                    <span className="bg-white pr-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                      Account Credentials
-                    </span>
-                  </div>
+            {/* Scope Notice (SuperAdmin only) */}
+            {!showTwoFactor && isSuperAdminMode && (
+              <div className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-700 flex items-start gap-2.5">
+                <Shield className="h-4 w-4 text-orange-600 flex-shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-semibold text-slate-900">Global Multi-GP Scope</p>
+                  <p className="text-slate-500 mt-0.5">
+                    SuperAdmin accounts access all{" "}
+                    {activeGpCount > 0 ? `${activeGpCount} active ` : ""}
+                    Gram Panchayats without tenant lock.
+                  </p>
                 </div>
-              </>
+              </div>
             )}
 
             {(error || urlError) && (
@@ -702,7 +611,7 @@ export default function LoginForm({
             </div>
           </div>
 
-          {/* Middle Live Selected GP Card / SuperAdmin Summary */}
+          {/* Middle Automatic GP Routing Card / SuperAdmin Summary */}
           <div className="relative my-8">
             {isSuperAdminMode ? (
               <div className="rounded-xl border border-white/10 bg-white/[0.06] backdrop-blur-sm p-6 space-y-4">
@@ -711,10 +620,12 @@ export default function LoginForm({
                     <ShieldCheck className="h-4 w-4" />
                     Platform Administration
                   </span>
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                    {availableGps.length} Active {availableGps.length === 1 ? "GP" : "GPs"}
-                  </span>
+                  {activeGpCount > 0 && (
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">
+                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                      {activeGpCount} Active {activeGpCount === 1 ? "GP" : "GPs"}
+                    </span>
+                  )}
                 </div>
 
                 <div className="grid grid-cols-3 gap-3 pt-1">
@@ -725,7 +636,7 @@ export default function LoginForm({
                   <div className="rounded-lg bg-slate-950/50 border border-white/10 p-3">
                     <p className="text-[11px] text-slate-400">Active Portals</p>
                     <p className="text-sm font-semibold text-white mt-0.5">
-                      {availableGps.length}
+                      {activeGpCount > 0 ? activeGpCount : "—"}
                     </p>
                   </div>
                   <div className="rounded-lg bg-slate-950/50 border border-white/10 p-3">
@@ -734,108 +645,49 @@ export default function LoginForm({
                   </div>
                 </div>
               </div>
-            ) : activeSelectedGp ? (
-              <div className="rounded-xl border border-white/10 bg-white/[0.06] backdrop-blur-sm p-5 xl:p-6 space-y-4">
+            ) : (
+              <div className="rounded-xl border border-white/10 bg-white/[0.06] backdrop-blur-sm p-5 xl:p-6 space-y-5">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-slate-300">
-                    <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                    Selected Gram Panchayat
+                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-orange-300">
+                    <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                    Automatic GP Sign-In
                   </span>
-                  <span className="rounded-md bg-white/10 border border-white/15 px-2 py-0.5 font-mono text-[11px] font-semibold text-orange-300">
-                    {activeSelectedGp.gpcode}
-                  </span>
+                  {activeGpCount > 0 && (
+                    <span className="rounded-full bg-white/10 border border-white/15 px-2.5 py-0.5 text-[11px] font-medium text-slate-200">
+                      {activeGpCount} Connected {activeGpCount === 1 ? "GP" : "GPs"}
+                    </span>
+                  )}
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <GPBadgeAvatar gp={activeSelectedGp} size="md" />
-                  <div className="min-w-0 flex-1">
-                    <h2 className="text-lg font-semibold text-white leading-snug">
-                      {activeSelectedGp.gpname}
+                  <div className="h-10 w-10 rounded-xl bg-orange-500/20 border border-orange-400/30 text-orange-300 flex items-center justify-center flex-shrink-0">
+                    <KeyRound className="h-5 w-5" />
+                  </div>
+                  <div className="min-w-0 flex-1 space-y-1">
+                    <h2 className="text-base font-semibold text-white leading-snug">
+                      No need to select your Gram Panchayat
                     </h2>
-                    {activeSelectedGp.gpaddress && (
-                      <p className="text-xs text-slate-300 mt-1 flex items-start gap-1.5">
-                        <MapPin className="h-3.5 w-3.5 text-orange-400 flex-shrink-0 mt-0.5" />
-                        <span>{activeSelectedGp.gpaddress}</span>
-                      </p>
-                    )}
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-3 gap-3 border-t border-white/10 pt-3.5 text-xs">
-                  <div>
-                    <p className="text-[11px] text-slate-400">Block</p>
-                    <p className="font-medium text-slate-100 truncate mt-0.5">
-                      {activeSelectedGp.blockname || "—"}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="text-[11px] text-slate-400">District</p>
-                    <p className="font-medium text-slate-100 truncate mt-0.5">
-                      {activeSelectedGp.district || "—"}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="text-[11px] text-slate-400">
-                      {activeSelectedGp.lgdCode ? "LGD Code" : "Subdivision"}
-                    </p>
-                    <p className="font-medium text-slate-100 truncate mt-0.5">
-                      {activeSelectedGp.lgdCode || activeSelectedGp.subDivision || "—"}
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Just enter your registered email and password. We automatically detect your
+                      assigned Gram Panchayat and open your role dashboard.
                     </p>
                   </div>
                 </div>
 
-                {/* Quick Multi-GP Switcher Chips */}
-                {availableGps.length > 1 && (
-                  <div className="border-t border-white/10 pt-3.5 space-y-2">
-                    <div className="flex items-center justify-between text-[11px] text-slate-400">
-                      <span>Quick Switch GP ({availableGps.length} connected)</span>
-                    </div>
-                    <div className="flex flex-wrap gap-1.5">
-                      {availableGps.slice(0, 4).map((gp) => {
-                        const isActive = gp.id === activeSelectedGp.id
-                        return (
-                          <button
-                            key={gp.id || gp.gpcode}
-                            type="button"
-                            disabled={isPending || isLoading}
-                            onClick={() => gp.id && handleSelectGp(gp.id)}
-                            className={cn(
-                              "inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-medium transition-all border",
-                              isActive
-                                ? "bg-orange-500 text-white border-orange-400 shadow-sm"
-                                : "bg-white/5 text-slate-300 border-white/10 hover:bg-white/10 hover:text-white"
-                            )}
-                          >
-                            <span className="truncate max-w-[140px]">
-                              {gp.gpnameinshort || gp.gpname}
-                            </span>
-                            <span
-                              className={cn(
-                                "font-mono text-[10px]",
-                                isActive ? "text-orange-100" : "text-slate-400"
-                              )}
-                            >
-                              {gp.gpcode}
-                            </span>
-                          </button>
-                        )
-                      })}
-                      {availableGps.length > 4 && (
-                        <span className="inline-flex items-center px-2 py-1 text-[11px] text-slate-400">
-                          +{availableGps.length - 4} more in selector
-                        </span>
-                      )}
-                    </div>
+                <div className="grid grid-cols-3 gap-3 border-t border-white/10 pt-4 text-xs">
+                  <div className="rounded-lg bg-slate-950/40 border border-white/10 p-3">
+                    <p className="text-[11px] text-slate-400">GP Selection</p>
+                    <p className="font-semibold text-emerald-300 mt-0.5">Automatic</p>
                   </div>
-                )}
-              </div>
-            ) : (
-              <div className="rounded-xl border border-white/10 bg-white/[0.05] p-6 space-y-2">
-                <p className="text-sm font-semibold text-white">Multi-GP Tenant Portal</p>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  No active Gram Panchayat profiles are configured yet. Use SuperAdmin mode to set
-                  up your first Gram Panchayat workspace.
-                </p>
+                  <div className="rounded-lg bg-slate-950/40 border border-white/10 p-3">
+                    <p className="text-[11px] text-slate-400">Workspace</p>
+                    <p className="font-semibold text-white mt-0.5">Role-Routed</p>
+                  </div>
+                  <div className="rounded-lg bg-slate-950/40 border border-white/10 p-3">
+                    <p className="text-[11px] text-slate-400">Data Scope</p>
+                    <p className="font-semibold text-white mt-0.5">Isolated</p>
+                  </div>
+                </div>
               </div>
             )}
           </div>
