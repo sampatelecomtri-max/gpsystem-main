@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { useRouter } from "next/navigation";
 import { ColumnDef } from "@tanstack/react-table";
 import {
@@ -67,7 +67,27 @@ async function updateActionPlan(id: string, data: Partial<ApprovedActionPlanDeta
 }
 
 // ----------------------------- CONSTANTS ---------------------------------
-const FINANCIAL_YEARS = ["2023-24", "2024-25", "2025-26", "2026-27", "2027-28", "2028-29", "2029-30"];
+const FINANCIAL_YEARS = [
+  "2023-2024",
+  "2024-2025",
+  "2025-2026",
+  "2026-2027",
+  "2027-2028",
+  "2028-2029",
+  "2029-2030",
+];
+
+// Normalize both "2026-27" and "2026-2027" to "2026-2027" so filtering never hides plans
+function normalizeFinancialYear(value: string | null | undefined): string {
+  const trimmed = (value || "").trim();
+  const shortMatch = trimmed.match(/^(\d{4})-(\d{2})$/);
+  if (shortMatch) {
+    const startYear = shortMatch[1];
+    const century = startYear.slice(0, 2);
+    return `${startYear}-${century}${shortMatch[2]}`;
+  }
+  return trimmed;
+}
 const SECTORS = [
   "Education",
   "Health",
@@ -107,7 +127,8 @@ interface InlineEditActionPlanTableProps {
 
 export function InlineEditActionPlanTable({ data }: InlineEditActionPlanTableProps) {
   const router = useRouter();
-  const [selectedYear, setSelectedYear] = useState<string>("");
+  const [selectedYear, setSelectedYear] = useState<string>("ALL");
+  const [selectedScheme, setSelectedScheme] = useState<string>("ALL");
   const [editingPlan, setEditingPlan] = useState<ActionPlanWithWorks | null>(null);
   const [formData, setFormData] = useState<Partial<ApprovedActionPlanDetails>>({});
   const [isSaving, setIsSaving] = useState(false);
@@ -244,6 +265,27 @@ export function InlineEditActionPlanTable({ data }: InlineEditActionPlanTablePro
       ),
     },
     {
+      accessorKey: "financialYear",
+      header: "FY",
+      cell: ({ row }) => (
+        <Badge variant="outline" className="whitespace-nowrap font-mono text-xs">
+          {row.original.financialYear || "-"}
+        </Badge>
+      ),
+    },
+    {
+      accessorKey: "schemeName",
+      header: "Scheme",
+      cell: ({ row }) => (
+        <div
+          className="max-w-[200px] truncate font-medium text-indigo-700 dark:text-indigo-300"
+          title={getFundDisplayName(row.original.schemeName ?? "")}
+        >
+          {row.original.schemeName || "-"}
+        </div>
+      ),
+    },
+    {
       accessorKey: "activityDescription",
       header: "Description",
       cell: ({ row }) => (
@@ -331,18 +373,6 @@ export function InlineEditActionPlanTable({ data }: InlineEditActionPlanTablePro
       cell: ({ row }) => <div>{row.original.totalduration || "-"}</div>,
     },
     {
-      accessorKey: "schemeName",
-      header: "Scheme",
-      cell: ({ row }) => (
-        <div
-          className="max-w-[200px] truncate"
-          title={getFundDisplayName(row.original.schemeName ?? "")}
-        >
-          {row.original.schemeName || "-"}
-        </div>
-      ),
-    },
-    {
       accessorKey: "upasamiti",
       header: "Upasamiti",
       cell: ({ row }) => <div>{row.original.upasamiti?.replace(/_/g, " ") || "-"}</div>,
@@ -368,40 +398,121 @@ export function InlineEditActionPlanTable({ data }: InlineEditActionPlanTablePro
     },
   ];
 
-  // ----------------------------- EDIT SHEET ----------------------------------
-  const filteredData = selectedYear ? data.filter(d => d.financialYear === selectedYear) : [];
+  // ----------------------------- FILTERS & DATA ------------------------------
+  const availableYears = useMemo(() => {
+    const yearSet = new Set<string>(FINANCIAL_YEARS);
+    for (const row of data) {
+      const normalized = normalizeFinancialYear(row.financialYear);
+      if (normalized) yearSet.add(normalized);
+    }
+    return Array.from(yearSet).sort((a, b) => b.localeCompare(a));
+  }, [data]);
+
+  const yearFilteredData = useMemo(() => {
+    if (selectedYear === "ALL") return data;
+    return data.filter(
+      (d) => normalizeFinancialYear(d.financialYear) === normalizeFinancialYear(selectedYear)
+    );
+  }, [data, selectedYear]);
+
+  const availableSchemes = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const row of yearFilteredData) {
+      const scheme = (row.schemeName || "").trim();
+      if (!scheme) continue;
+      counts.set(scheme, (counts.get(scheme) || 0) + 1);
+    }
+    return Array.from(counts.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+  }, [yearFilteredData]);
+
+  const filteredData = useMemo(() => {
+    if (selectedScheme === "ALL") return yearFilteredData;
+    return yearFilteredData.filter(
+      (d) => (d.schemeName || "").trim() === selectedScheme
+    );
+  }, [yearFilteredData, selectedScheme]);
+
+  const editYearOptions = useMemo(() => {
+    const set = new Set<string>(availableYears);
+    if (formData.financialYear) set.add(formData.financialYear);
+    return Array.from(set).sort((a, b) => b.localeCompare(a));
+  }, [availableYears, formData.financialYear]);
 
   return (
     <div className="space-y-8">
-      {/* Financial Year Selector */}
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-4 bg-gradient-to-r from-indigo-500/10 via-purple-500/10 to-pink-500/10 dark:from-indigo-500/5 dark:via-purple-500/5 dark:to-pink-500/5 p-6 rounded-2xl border border-indigo-100 dark:border-zinc-800 transition-all duration-300 hover:shadow-md">
-        <div className="flex items-center gap-4 w-full sm:w-auto">
+      {/* Financial Year & Scheme Selectors */}
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 bg-gradient-to-r from-indigo-500/10 via-purple-500/10 to-pink-500/10 dark:from-indigo-500/5 dark:via-purple-500/5 dark:to-pink-500/5 p-6 rounded-2xl border border-indigo-100 dark:border-zinc-800 transition-all duration-300 hover:shadow-md">
+        <div className="flex items-center gap-4 w-full lg:w-auto">
           <div className="bg-white dark:bg-zinc-900 p-3 rounded-xl shadow-sm border border-indigo-50 dark:border-zinc-800 text-indigo-600 dark:text-indigo-400">
             <CalendarDays className="w-6 h-6" />
           </div>
           <div>
             <Label className="text-lg font-bold text-gray-900 dark:text-gray-100">
-              Financial Year
+              Filter Plans
             </Label>
-            <p className="text-sm text-muted-foreground mt-0.5">Select a year to view the filtered data</p>
+            <p className="text-sm text-muted-foreground mt-0.5">
+              Showing {filteredData.length} of {data.length} approved plans
+              {selectedYear !== "ALL" ? ` for ${selectedYear}` : ""}
+              {selectedScheme !== "ALL" ? ` · ${selectedScheme}` : ""}
+            </p>
           </div>
         </div>
 
-        <Select value={selectedYear} onValueChange={setSelectedYear}>
-          <SelectTrigger className="w-full sm:w-[280px] h-12 bg-white dark:bg-zinc-900 border-indigo-100 dark:border-zinc-700 shadow-sm rounded-xl text-base font-medium focus:ring-indigo-500 transition-all">
-            <SelectValue placeholder="Choose financial year..." />
-          </SelectTrigger>
-          <SelectContent className="rounded-xl border-indigo-100 dark:border-zinc-800 shadow-lg">
-            {FINANCIAL_YEARS.map((year) => (
-              <SelectItem key={year} value={year} className="rounded-lg my-1 cursor-pointer hover:bg-indigo-50 dark:hover:bg-zinc-800 py-2.5">
-                {year}
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto">
+          <Select
+            value={selectedYear}
+            onValueChange={(value) => {
+              setSelectedYear(value);
+              setSelectedScheme("ALL");
+            }}
+          >
+            <SelectTrigger className="w-full sm:w-[210px] h-11 bg-white dark:bg-zinc-900 border-indigo-100 dark:border-zinc-700 shadow-sm rounded-xl text-sm font-medium focus:ring-indigo-500 transition-all">
+              <SelectValue placeholder="Financial year..." />
+            </SelectTrigger>
+            <SelectContent className="rounded-xl border-indigo-100 dark:border-zinc-800 shadow-lg">
+              <SelectItem value="ALL" className="rounded-lg my-0.5 cursor-pointer font-medium">
+                All Years ({data.length})
               </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
+              {availableYears.map((year) => {
+                const count = data.filter(
+                  (d) => normalizeFinancialYear(d.financialYear) === year
+                ).length;
+                return (
+                  <SelectItem
+                    key={year}
+                    value={year}
+                    className="rounded-lg my-0.5 cursor-pointer hover:bg-indigo-50 dark:hover:bg-zinc-800"
+                  >
+                    {year} {count > 0 ? `(${count})` : ""}
+                  </SelectItem>
+                );
+              })}
+            </SelectContent>
+          </Select>
+
+          <Select value={selectedScheme} onValueChange={setSelectedScheme}>
+            <SelectTrigger className="w-full sm:w-[240px] h-11 bg-white dark:bg-zinc-900 border-indigo-100 dark:border-zinc-700 shadow-sm rounded-xl text-sm font-medium focus:ring-indigo-500 transition-all">
+              <SelectValue placeholder="All schemes..." />
+            </SelectTrigger>
+            <SelectContent className="rounded-xl border-indigo-100 dark:border-zinc-800 shadow-lg max-h-72">
+              <SelectItem value="ALL" className="rounded-lg my-0.5 cursor-pointer font-medium">
+                All Schemes ({yearFilteredData.length})
+              </SelectItem>
+              {availableSchemes.map(([scheme, count]) => (
+                <SelectItem
+                  key={scheme}
+                  value={scheme}
+                  className="rounded-lg my-0.5 cursor-pointer hover:bg-indigo-50 dark:hover:bg-zinc-800"
+                >
+                  {scheme} ({count})
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
       </div>
 
-      {selectedYear ? (
+      {data.length > 0 ? (
         <div className="animate-in slide-in-from-bottom-4 fade-in duration-500">
           <DataTable columns={columns} data={filteredData} />
         </div>
@@ -411,9 +522,9 @@ export function InlineEditActionPlanTable({ data }: InlineEditActionPlanTablePro
             <div className="absolute -top-2 -right-2 w-6 h-6 bg-indigo-500 rounded-full animate-ping opacity-20" />
             <FileQuestion className="w-12 h-12 text-indigo-400" strokeWidth={1.5} />
           </div>
-          <h3 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">No Year Selected</h3>
+          <h3 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">No Action Plans Found</h3>
           <p className="text-muted-foreground text-center max-w-md text-lg">
-            Please choose a financial year from the selector above to explore the approved action plans.
+            No approved action plans are saved for this Gram Panchayat yet. Upload a GP-wise Excel template or add a single plan to get started.
           </p>
         </div>
       )}
@@ -455,7 +566,7 @@ export function InlineEditActionPlanTable({ data }: InlineEditActionPlanTablePro
                       <SelectValue placeholder="Select year" />
                     </SelectTrigger>
                     <SelectContent>
-                      {FINANCIAL_YEARS.map((year) => (
+                      {editYearOptions.map((year) => (
                         <SelectItem key={year} value={year}>
                           {year}
                         </SelectItem>

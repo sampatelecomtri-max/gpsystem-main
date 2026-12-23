@@ -1,9 +1,12 @@
 import { db } from "@/lib/db";
 import { workStatus } from "@prisma/client";
+import { getActiveGpProfileId, withGpScope } from "@/lib/gp-context";
 
-export async function getApprovedActionPlans() {
+export async function getApprovedActionPlans(gpProfileId?: string) {
   try {
+    const activeGpId = await getActiveGpProfileId(gpProfileId);
     const actionPlans = await db.approvedActionPlanDetails.findMany({
+      where: withGpScope({}, activeGpId),
       include: {
         WorksDetail: {
           include: {
@@ -17,9 +20,7 @@ export async function getApprovedActionPlans() {
           },
         },
       },
-      orderBy: {
-        activityCode: "asc",
-      },
+      orderBy: [{ financialYear: "desc" }, { activityCode: "asc" }],
     });
     return actionPlans;
   } catch (error) {
