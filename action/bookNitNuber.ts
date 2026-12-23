@@ -131,7 +131,13 @@ const NitUpdateValidationSchema = z.object({
     .nonempty("Place for Opening Bids is required"),
   tender_vilidity_bids: z.string().nonempty("Validity of Bids is required"),
   supplynit: z.boolean().optional(),
-  nitMode: z.enum(["ONLINE", "MANUAL"]).default("ONLINE"),
+  nitMode: z.preprocess(
+    (value) =>
+      value === null || value === undefined || value === ""
+        ? undefined
+        : value,
+    z.enum(["ONLINE", "MANUAL"]).optional()
+  ),
 });
 
 export async function updateNitNumber(
@@ -161,6 +167,15 @@ export async function updateNitNumber(
       nitMode: formData.get("nitMode"),
     });
 
+    const existingNit = await db.nitDetails.findUnique({
+      where: { id: validatedData.id },
+      select: { nitMode: true },
+    });
+
+    if (!existingNit) {
+      return { error: "Tender not found" };
+    }
+
     // Update the NIT in the database
     await db.nitDetails.update({
       where: { id: validatedData.id },
@@ -178,7 +193,7 @@ export async function updateNitNumber(
         placeOfOpeningBids: validatedData.tender_place_opening_bids,
         bidValidity: parseInt(validatedData.tender_vilidity_bids),
         isSupply: validatedData.supplynit,
-        nitMode: validatedData.nitMode,
+        nitMode: validatedData.nitMode ?? existingNit.nitMode,
       },
     });
 

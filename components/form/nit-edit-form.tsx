@@ -44,6 +44,7 @@ const NitEditValidationSchema = z.object({
   tender_vilidity_bids: z.string().nonempty("Validity of Bids is required"),
   supplynit: z.boolean().optional(),
   isPublished: z.boolean().optional(),
+  nitMode: z.enum(["ONLINE", "MANUAL"]),
 });
 
 type FormValues = z.infer<typeof NitEditValidationSchema>;
@@ -239,6 +240,17 @@ export default function NitEditForm({
                     control={form.control}
                     name="supplynit"
                     label="For Supply NIT"
+                    containerClass="col-span-2"
+                  />
+                  <CustomFormField
+                    fieldType={FormFieldType.SELECT}
+                    control={form.control}
+                    name="nitMode"
+                    label="NIT Mode"
+                    options={[
+                      { value: "ONLINE", label: "Online" },
+                      { value: "MANUAL", label: "Offline (Manual)" },
+                    ]}
                     containerClass="col-span-2"
                   />
                 </>

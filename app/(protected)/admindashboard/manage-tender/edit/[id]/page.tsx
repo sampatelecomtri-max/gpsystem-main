@@ -37,6 +37,7 @@ export default async function EditNitPage({ params }: EditNitPageProps) {
     tender_vilidity_bids: String(nit.bidValidity || ""),
     supplynit: Boolean(nit.isSupply),
     isPublished: Boolean(nit.isPublished),
+    nitMode: nit.nitMode,
   };
 
   return (
