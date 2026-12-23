@@ -5,10 +5,11 @@ import { useState, useMemo } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 import {
   BookOpen, Calendar, Clock, Hash, MapPin, 
-  Wallet, PlusCircle, CheckCircle2, AlertCircle, FileText, LayoutGrid, Activity
+  Wallet, PlusCircle, CheckCircle2, AlertCircle, FileText, LayoutGrid, Activity, FileSpreadsheet
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -101,12 +102,20 @@ export default function AddActionPlanForm() {
 
   return (
     <div className="max-w-5xl mx-auto py-6">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 flex items-center gap-2">
-          <PlusCircle className="h-8 w-8 text-blue-600" />
-          Create New Action Plan
-        </h1>
-        <p className="text-gray-500 mt-1">Fill out the details below to add a new project to the action plan.</p>
+      <div className="mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <h1 className="text-3xl font-bold text-gray-900 flex items-center gap-2">
+            <PlusCircle className="h-8 w-8 text-blue-600" />
+            Create New Action Plan
+          </h1>
+          <p className="text-gray-500 mt-1">Fill out the details below to add a new project to the action plan.</p>
+        </div>
+        <Button asChild variant="outline" className="gap-2 w-fit border-emerald-200 text-emerald-700 hover:bg-emerald-50 hover:text-emerald-800">
+          <Link href="/admindashboard/work-manage/upload">
+            <FileSpreadsheet className="h-4 w-4" />
+            Bulk Upload (GP Template)
+          </Link>
+        </Button>
       </div>
 
       <Form {...form}>
@@ -142,7 +151,6 @@ export default function AddActionPlanForm() {
                   <Select onValueChange={field.onChange} defaultValue={field.value}>
                     <FormControl><SelectTrigger><SelectValue placeholder="Select Upasamiti" /></SelectTrigger></FormControl>
                     <SelectContent>
-                      <SelectItem value="Siksha">Siksha (Education)</SelectItem>
                       <SelectItem value="Janasastha">Janasastha (Public Health)</SelectItem>
                       <SelectItem value="Nari_O_Sishu">Nari O Sishu Unnoyan (Women & Child Dev)</SelectItem>
                       <SelectItem value="Samajkalyan">Samajkalyan (Social Welfare)</SelectItem>
