@@ -68,13 +68,13 @@ async function updateActionPlan(id: string, data: Partial<ApprovedActionPlanDeta
 
 // ----------------------------- CONSTANTS ---------------------------------
 const FINANCIAL_YEARS = [
-  "2023-2024",
-  "2024-2025",
-  "2025-2026",
-  "2026-2027",
-  "2027-2028",
-  "2028-2029",
-  "2029-2030",
+  "2023-24",
+  "2024-25",
+  "2025-26",
+  "2026-27",
+  "2027-28",
+  "2028-29",
+  "2029-30",
 ];
 
 // Normalize both "2026-27" and "2026-2027" to "2026-2027" so filtering never hides plans
