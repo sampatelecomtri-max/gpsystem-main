@@ -4,10 +4,13 @@ import { SCHEME_FUNDS } from "@/constants/funds";
 import type { GPInfo } from "@/constants/gpinfor";
 
 export const FINANCIAL_YEAR_OPTIONS = [
-  "2024-2025",
-  "2025-2026",
-  "2026-2027",
-  "2027-2028",
+  "2024-25",
+  "2025-26",
+  "2026-27",
+  "2027-28",
+  "2028-29",
+  "2029-30",
+  "2030-31",
 ] as const;
 
 export const UPASAMITI_OPTIONS = [
