@@ -40,7 +40,7 @@ export const gpshortname =
 export const gpdistrict =
   process.env.NEXT_PUBLIC_DEFAULT_GP_DISTRICT || "Dakshin Dinajpur";
 export const gpsubdivision =
-  process.env.NEXT_PUBLIC_DEFAULT_GP_SUBDIVISION || "Gangarampur";
+  process.env.NEXT_PUBLIC_DEFAULT_GP_SUBDIVISION || "Balurghat";
 
 export const DEFAULT_GP_INFO: GPInfo = {
   gpname,
